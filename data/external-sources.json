@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T13:09:59.017772+00:00",
-  "generatedAtGhana": "2026-12-03T13:09:59.017772+00:00",
+  "generatedAt": "2026-12-04T19:38:22.141242+00:00",
+  "generatedAtGhana": "2026-12-04T19:38:22.141242+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
     "gseIndices": {
-      "asOf": "02/12/2026",
-      "composite": 13669.72,
-      "financialStocks": 6867.83,
+      "asOf": "03/12/2026",
+      "composite": 13570.55,
+      "financialStocks": 6730.47,
       "source": "Ghana Stock Exchange",
       "url": "https://gse.com.gh/"
     },
@@ -19,14 +19,14 @@
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 11.83,
+      "usdGhsMid": 11.81,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "02 Dec 2026",
-      "usdGhsBuying": 11.8241,
-      "usdGhsSelling": 11.8359
+      "asOf": "03 Dec 2026",
+      "usdGhsBuying": 11.8041,
+      "usdGhsSelling": 11.8159
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -229,7 +229,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.8300 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.8100 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -397,7 +397,7 @@
       "category": "Investment research"
     },
     {
-      "title": "W European Sovereign Outlook ‘Deteriorating’ on Rising Fiscal Pressures",
+      "title": "Rates, Disruption Drive Deteriorating 2027 NA LevFin Outlook",
       "url": "https://www.fitchratings.com/",
       "summary": "",
       "publishedAt": null,
@@ -525,130 +525,130 @@
       "category": "Sovereign credit research"
     },
     {
-      "title": "Private sector role in power distribution could save Ghana $2b – Minister",
-      "url": "https://www.ghanabusinessnews.com/2026/12/03/private-sector-role-in-power-distribution-could-save-ghana-2b-minister/",
-      "summary": "Bunso Cocoa College in the Eastern Region has graduated 80 students in Diploma in Agronomy and Extension (Cocoa and Coffee), urging the government and relevant state authorities to collaborate against negative impact of illegal mining on the Cocoa Sector. The ",
-      "publishedAt": "2026-12-03T11:36:19+00:00",
+      "title": "Bank cyber attacks: Six arrested in 48 hours",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/bank-cyber-attacks-six-arrested-in-48-hours/",
+      "summary": "Sam George returns to Parliament with arrests after Tuesday’s assurances; eight banks await full online restoration as tighter payment-sector safeguards loom The post Bank cyber attacks: Six arrested in 48 hours appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-04T19:30:28+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Stakeholders call for suspension of proposed ban on cashew export",
-      "url": "https://www.ghanabusinessnews.com/2026/12/03/stakeholders-call-for-suspension-of-proposed-ban-on-cashew-export/",
-      "summary": "Stakeholders in the cashew sector value chain in the Bono Region have called on the government to suspend the proposed three-month ban on exports of cashew, calling for broader and extensive national consultations. The post Stakeholders call for suspension of ",
-      "publishedAt": "2026-12-03T10:04:51+00:00",
+      "title": "Mensa Otabil, come clear: Mary prays — She does not save",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/mensa-otabil-come-clear-mary-prays-she-does-not-save/",
+      "summary": "A Christian may disagree with the Catholic Church. A pastor may question its teachings. But disagreement carries a responsibility: before challenging another person’s faith, explain honestly what that faith teaches. The post Mensa Otabil, come clear: Mary pray",
+      "publishedAt": "2026-12-04T19:20:14+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "The dictator label does not totally fit Nkrumah",
-      "url": "https://www.ghanabusinessnews.com/2026/12/03/the-dictator-label-does-not-totally-fit-nkrumah/",
-      "summary": "History becomes dishonest when a label takes the place of an explanation. Sixty years after the overthrow of Osagyefo Dr. Kwame Nkrumah on February 24, 1966, Ghana still struggles to discuss its first President without putting him on trial—or placing him beyon",
-      "publishedAt": "2026-12-03T09:56:30+00:00",
+      "title": "We know who is behind the cyber attacks — Sam George",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/we-know-who-is-behind-the-cyber-attacks-sam-george/",
+      "summary": "Beatrice Abena Afriyie did not go to the ATM at Madina Market simply to withdraw money. In her mind, she had gone to rescue it. The post We know who is behind the cyber attacks — Sam George appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-04T19:13:23+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Ghana pays 99.71% of ECOWAS Community Levy—Commission President",
-      "url": "https://www.ghanabusinessnews.com/2026/12/02/ghana-pays-99-71-of-ecowas-community-levy-commission-president/",
-      "summary": "Ghana has paid 99.71 per cent of its assessed Community Levy to the Economic Community of West African States (ECOWAS), General Birame Diop, the President of the ECOWAS Commission, General has told the ECOWAS Parliament. The post Ghana pays 99.71% of ECOWAS Co",
-      "publishedAt": "2026-12-02T21:09:38+00:00",
+      "title": "Mahama leads Global South leaders to sign Accra Reset Memorandum",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/mahama-leads-global-south-leaders-to-sign-accra-reset-memorandum/",
+      "summary": "President John Dramani Mahama on Thursday led world leaders from the Global South to sign the Accra Reset Memorandum at the Presidency in Accra. The post Mahama leads Global South leaders to sign Accra Reset Memorandum appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-04T10:06:56+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "About 38 young people acquire HIV daily in Ghana – Minister",
-      "url": "https://www.ghanabusinessnews.com/2026/12/02/about-38-young-people-acquire-hiv-daily-in-ghana-minister/",
-      "summary": "Based on an estimated 13,951 new infections in 2025, about 38 young people acquire HIV daily in Ghana, with a significant proportion being young people, Mr George Opare Addo, the Minister of Youth Development and Empowerment has said. The post About 38 young p",
-      "publishedAt": "2026-12-02T20:33:34+00:00",
+      "title": "Obasanjo calls for implementation of Africa’s development agenda",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/obasanjo-calls-for-implementation-of-africas-development-agenda/",
+      "summary": "Former Nigerian President Olusegun Obasanjo has urged African leaders to prioritise implementation over rhetoric, saying the continent's development ambitions would remain elusive without concrete action. The post Obasanjo calls for implementation of Africa’s ",
+      "publishedAt": "2026-12-04T10:03:32+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Germany boosts Ukraine support with €33m for defence, medicine",
-      "url": "https://www.ghanabusinessnews.com/2026/12/02/germany-boosts-ukraine-support-with-e33m-for-defence-medicine/",
-      "summary": "Germany will provide Ukraine with an additional €33 million ($36 million) via NATO to finance drone defence equipment, medical supplies and winter clothing, German Foreign Minister Johann Wadephul said on Wednesday. The post Germany boosts Ukraine support with",
-      "publishedAt": "2026-12-02T20:27:17+00:00",
+      "title": "Mood in German car industry worsens significantly – Ifo Institute",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/mood-in-german-car-industry-worsens-significantly-ifo-ifo-institute/",
+      "summary": "The mood in the German car industry deteriorated in November, with the ifo Institute's business climate index falling from minus 4.1 points in October to minus 12 points. The post Mood in German car industry worsens significantly – Ifo Institute appeared first",
+      "publishedAt": "2026-12-04T10:00:20+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Questions surrounding Ghana Standards Authority’s flow measurement laboratory",
-      "url": "https://www.ghanabusinessnews.com/2026/12/02/questions-surrounding-ghana-standards-authoritys-flow-measurement-laboratory/",
-      "summary": "On November 24, 2026, the Ghana Standards Authority (GSA) published a Request for Expressions of Interest (REOI) in the Ghanaian Times, inviting private-sector partners to upgrade and operate its Industrial Flowmeter Calibration Laboratory and provide nationwi",
-      "publishedAt": "2026-12-02T06:48:21+00:00",
+      "title": "Saint Lucia invites Ghanaian businesses to explore investment opportunities",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/saint-lucia-invites-ghanaian-businesses-to-explore-investment-opportunities/",
+      "summary": "Saint Lucia has invited Ghanaian businesses and investors to explore opportunities in its tourism, manufacturing, infrastructure, real estate and blue economy sectors to deepen economic cooperation between the two countries. The post Saint Lucia invites Ghanai",
+      "publishedAt": "2026-12-04T09:27:11+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Bolgatanga records 232 new HIV cases in 10 months",
-      "url": "https://www.ghanabusinessnews.com/2026/12/02/bolgatanga-records-232-new-hiv-cases-in-10-months/",
-      "summary": "The Bolgatanga Municipality has recorded a total of 232 new HIV infections between January and October 2026. The post Bolgatanga records 232 new HIV cases in 10 months appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-02T03:56:42+00:00",
+      "title": "AU levy could generate $1.2b annually – says Mahama",
+      "url": "https://www.ghanabusinessnews.com/2026/12/04/au-levy-could-generate-1-2b-annually-says-mahama/",
+      "summary": "President John Dramani Mahama has urged African Union (AU) member states to fully implement a 0.2 per cent import levy to generate an estimated $1.2 billion annually and reduce the Union's dependence on donor funding. The post AU levy could generate $1.2b annu",
+      "publishedAt": "2026-12-04T08:33:29+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Ecobank, GCB, 4 others maintain top 6 places in banking industry – PwC",
-      "url": "https://www.myjoyonline.com/ecobank-gcb-4-others-maintain-top-6-places-in-banking-industry-pwc/",
-      "summary": "According to the PwC Quarterly Banking League Table, Zenith Bank (+10.8%) and Fidelity (+7.3%) recorded the strongest quarter-on-quarter asset growth in the tier, while Ecobank was the only Tier 1 bank to contract (-1.2%).",
-      "publishedAt": "2026-12-03T12:56:30+00:00",
+      "title": "‘My sweat on the farm brought me to shake hands with the President’ – 2026 National Best Farmer",
+      "url": "https://www.myjoyonline.com/my-sweat-on-the-farm-brought-me-to-shake-hands-with-the-president-2026-national-best-farmer/",
+      "summary": "The 2026 Overall National Best Farmer, Dr David Kwabena Mensah, says his hard work in agriculture has earned him national recognition and an opportunity to shake hands with the President.",
+      "publishedAt": "2026-12-04T19:29:35+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Budget 2027: Can Ghana’s energy sector reform unlock industrialisation and value addition in the mining sector?",
-      "url": "https://www.myjoyonline.com/budget-2027-can-ghanas-energy-sector-reform-unlock-industrialisation-and-value-addition-in-the-mining-sector/",
-      "summary": "Such projects as the steel-producing plants, oil refinery… which we are planning….. as well as Volta and Bui electrification schemes….Energy is an indispensable element in industrialisation. Without energy… it is idle to talk of industrialisation. Address by D",
-      "publishedAt": "2026-12-03T11:54:34+00:00",
+      "title": "COCOBOD commends WACLI for boosting cocoa production in Wassa Amenfi Districts",
+      "url": "https://www.myjoyonline.com/cocobod-commends-wacli-for-boosting-cocoa-production-in-wassa-amenfi-districts/",
+      "summary": "The Ghana Cocoa Board (COCOBOD) has commended Preferred by Nature and its consortium partners for supporting cocoa farmers in the Wassa Amenfi West Municipality of the Western Region through the implementation of the Community-Based Adaptation to Climate Chang",
+      "publishedAt": "2026-12-04T18:20:38+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Chai Energy PLC offers investors a stable 7% US dollar linked return paid biannually in cedis",
-      "url": "https://www.myjoyonline.com/chai-energy-plc-offers-investors-a-stable-7-us-dollar-linked-return-paid-biannually-in-cedis/",
-      "summary": "Chai Energy PLC has launched a GH¢3.57 billion initial public offering (IPO), seeking to raise capital to acquire strategic interests in Ghana’s power generation sector and expand indigenous participation in the energy industry. Dubbed The Power IPO, the offer",
-      "publishedAt": "2026-12-03T10:53:39+00:00",
+      "title": "Gov’t to amend procurement law to promote made-in-Ghana food – Mahama",
+      "url": "https://www.myjoyonline.com/govt-to-amend-procurement-law-to-promote-made-in-ghana-food-mahama/",
+      "summary": "President John Dramani Mahama says the government will amend the country’s procurement law to compel public institutions to prioritise locally produced food in their purchases.",
+      "publishedAt": "2026-12-04T18:01:26+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Don’t just celebrate farmers, fix their problems – PFAG to Government",
-      "url": "https://www.myjoyonline.com/dont-just-celebrate-farmers-fix-their-problems-pfag-to-government/",
-      "summary": "As Ghana marks the 42nd National Farmers’ Day, the Peasant Farmers Association of Ghana (PFAG) says the celebration alone is not enough. In a press release issued in Accra on Thursday, the Association called on Government and all stakeholders to urgently addre",
-      "publishedAt": "2026-12-03T08:18:50+00:00",
+      "title": "Ghana produced 723,000 metric tonnes of fish in 2025 – Fisheries Minister",
+      "url": "https://www.myjoyonline.com/ghana-produced-723000-metric-tonnes-of-fish-in-2025-fisheries-minister/",
+      "summary": "Ghana produced approximately 723,000 metric tonnes of fish in 2025, with inland capture fisheries and aquaculture accounting for nearly 39 per cent of total production, the Minister for Fisheries and Aquaculture, Emelia Arthur, has disclosed.",
+      "publishedAt": "2026-12-04T17:25:53+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Betterland rejects galamsey allegations, pledges responsible mining",
-      "url": "https://www.myjoyonline.com/betterland-rejects-galamsey-allegations-pledges-responsible-mining/",
-      "summary": "Betterland Ghana Limited has rejected allegations linking it to illegal mining activities at and around its concession at Gwira Banso in the Nzema East Municipality of the Western Region, insisting that it holds the required mineral rights and regulatory appro",
-      "publishedAt": "2026-12-03T07:50:27+00:00",
+      "title": "AngloGold Ashanti Obuasi Mine donates GH¢600,000 worth of items to support Farmers’ Day celebrations in Ashanti Region",
+      "url": "https://www.myjoyonline.com/anglogold-ashanti-obuasi-mine-donates-gh%c2%a2600000-worth-of-items-to-support-farmers-day-celebrations-in-ashanti-region/",
+      "summary": "AngloGold Ashanti Obuasi Mine has donated agricultural inputs, equipment, machinery and other assorted items valued at GH¢600,000 to support the 42nd National Farmers’ Day celebration across eight districts and municipalities in the Ashanti Region.",
+      "publishedAt": "2026-12-04T17:23:05+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Ghanaian entrepreneur Bright Obeng brings together 160 finance leaders and guests at Brussels CFO Gala",
-      "url": "https://www.myjoyonline.com/ghanaian-entrepreneur-bright-obeng-brings-together-160-finance-leaders-and-guests-at-brussels-cfo-gala/",
-      "summary": "Ghanaian-born entrepreneur Bright Obeng has brought together 160 chief financial officers (CFOs) and invited guests at the inaugural CFO Gala in Brussels, Belgium, in a move to strengthen professional networks among Europe’s financial leaders.",
-      "publishedAt": "2026-12-03T06:38:00+00:00",
+      "title": "Ghana must strengthen cyber defences, not retreat from digital banking – Expert",
+      "url": "https://www.myjoyonline.com/ghana-must-strengthen-cyber-defences-not-retreat-from-digital-banking-expert/",
+      "summary": "Financial management and digital finance expert Patrick Botchwey has urged Ghana to strengthen its cybersecurity systems rather than retreat from digital banking following the recent attacks on the country's financial sector.",
+      "publishedAt": "2026-12-04T16:33:52+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Sandvik Ghana clinches top spot for Mine Supplies and Support Services at 12th GMIA",
-      "url": "https://www.myjoyonline.com/sandvik-ghana-clinches-top-spot-for-mine-supplies-and-support-services-at-12th-gmia/",
-      "summary": "Sandvik Mining and Construction Ghana Ltd has cemented its position as a force to reckon with in Ghana’s mining sector by securing a top award.",
-      "publishedAt": "2026-12-03T04:11:00+00:00",
+      "title": "Dr David Kwabena Mensah crowned overall National Best Farmer for 2026",
+      "url": "https://www.myjoyonline.com/dr-david-kwabena-mensah-crowned-overall-national-best-farmer-for-2026/",
+      "summary": "Dr David Kwabena Mensah from the Bole District in the Savannah Region has been named the Overall National Best Farmer for 2026 at the 42nd National Farmers’ Day celebration in Sunyani.",
+      "publishedAt": "2026-12-04T15:40:21+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "NPA draft bill remains open to revision – Energy Minister says",
-      "url": "https://www.myjoyonline.com/npa-draft-bill-remains-open-to-revision-energy-minister-says/",
-      "summary": "Energy Minister John Abdulai Jinapor has sought to calm growing unease in the country’s downstream petroleum sector, assuring industry operators that negotiations remain open regarding controversial draft legislation. Speaking at a stakeholders’ forum in Accra",
-      "publishedAt": "2026-12-02T19:16:20+00:00",
+      "title": "Gov’t to end individual fertiliser distribution; farmers urged to register at service centres",
+      "url": "https://www.myjoyonline.com/govt-to-end-individual-fertiliser-distribution-farmers-urged-to-register-at-service-centres/",
+      "summary": "President John Dramani Mahama has announced plans to end the individual distribution of subsidised fertiliser to farmers, with supplies to be channelled through designated Farmer Service Centres.",
+      "publishedAt": "2026-12-04T14:48:27+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,16 +694,16 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
       "url": "https://disclosure.gse.com.gh:8443/",
       "category": "Official disclosures",
       "kind": "html",
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "ok": false,
+      "error": "The read operation timed out",
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,7 +730,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,7 +739,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": false,
       "error": "The read operation timed out",
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": false,
       "error": "The read operation timed out",
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": false,
       "error": "The read operation timed out",
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-03T13:09:59.017772+00:00"
+      "fetchedAt": "2026-12-04T19:38:22.141242+00:00"
     }
   ]
 }
