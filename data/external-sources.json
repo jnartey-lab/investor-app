@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T19:06:16.625995+00:00",
-  "generatedAtGhana": "2026-12-06T19:06:16.625995+00:00",
+  "generatedAt": "2026-12-08T00:22:43.659661+00:00",
+  "generatedAtGhana": "2026-12-08T00:22:43.659661+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
     "gseIndices": {
-      "asOf": "03/12/2026",
-      "composite": 13570.55,
-      "financialStocks": 6730.47,
+      "asOf": "07/12/2026",
+      "composite": 13553.46,
+      "financialStocks": 6753.25,
       "source": "Ghana Stock Exchange",
       "url": "https://gse.com.gh/"
     },
@@ -19,14 +19,14 @@
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 11.81,
+      "usdGhsMid": 11.94,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "03 Dec 2026",
-      "usdGhsBuying": 11.8041,
-      "usdGhsSelling": 11.8159
+      "asOf": "07 Dec 2026",
+      "usdGhsBuying": 11.934,
+      "usdGhsSelling": 11.946
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -229,7 +229,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.8100 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.9400 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -397,7 +397,7 @@
       "category": "Investment research"
     },
     {
-      "title": "Rates, Disruption Drive Deteriorating 2027 NA LevFin Outlook",
+      "title": "Moderate Credit Growth Limits Systemic Banking Sector Stress",
       "url": "https://www.fitchratings.com/",
       "summary": "",
       "publishedAt": null,
@@ -525,6 +525,46 @@
       "category": "Sovereign credit research"
     },
     {
+      "title": "Alcohol abuse on the rise among German children, study finds",
+      "url": "https://www.ghanabusinessnews.com/2026/12/07/alcohol-abuse-on-the-rise-among-german-children-study-finds/",
+      "summary": "Excessive alcohol consumption is a problem. And when children as young as ten end up in the hospital from drinking, DAK head Storm sees a warning sign. The post Alcohol abuse on the rise among German children, study finds appeared first on Ghana Business News ",
+      "publishedAt": "2026-12-07T15:28:28+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Banking on weak controls: Deutsche Bank report flagged gaps in Ecobank Nigeria’s anti-money laundering programme",
+      "url": "https://www.ghanabusinessnews.com/2026/12/07/banking-on-weak-controls-deutsche-bank-report-flagged-gaps-in-ecobank-nigerias-anti-money-laundering-programme/",
+      "summary": "A confidential Deutsche Bank due diligence report raised concerns about Ecobank Nigeria Limited's role as a financial gatekeeper, identifying potential deficiencies and weaknesses in controls designed to detect and prevent money laundering and other illicit fi",
+      "publishedAt": "2026-12-07T06:45:58+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Sexual and Gender-Based Violence: Survivors in Uganda rebuild their lives through gardening",
+      "url": "https://www.ghanabusinessnews.com/2026/12/07/sexual-and-gender-based-violence-survivors-in-uganda-rebuild-their-lives-through-gardening/",
+      "summary": "Esther is 36 and a mother of seven. Esther is not her real name. For 11 years, she says, her life was shaped by violence inside the home, a place where safety should have been ordinary. The post Sexual and Gender-Based Violence: Survivors in Uganda rebuild the",
+      "publishedAt": "2026-12-07T06:36:02+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Black Queens thrash Papua New Guinea to reach final phase of FIFA Women’s World Cup play-offs",
+      "url": "https://www.ghanabusinessnews.com/2026/12/07/black-queens-thrash-papua-new-guinea-to-reach-final-phase-of-fifa-womens-world-cup-play-offs/",
+      "summary": "The Black Queens of Ghana moved a step closer to qualifying for the 2027 FIFA Women's World Cup after a commanding 7-0 victory over Papua New Guinea secured their place in the final phase of the FIFA Women's World Cup Play-Off Tournament. The post Black Queens",
+      "publishedAt": "2026-12-07T06:16:58+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Gyau and Agyemang secure 2-0 victory for Kotoko over Hearts",
+      "url": "https://www.ghanabusinessnews.com/2026/12/07/gyau-and-agyemang-secure-2-0-victory-for-kotoko-over-hearts/",
+      "summary": "Kumasi Asante Kotoko ended their five-match winless run in the 2026/27 Ghana Premier League with a hard-fought 2-0 victory over arch-rivals Accra Hearts of Oak in their Match Week 13 encounter at the Baba Yara Stadium in Kumasi. The post Gyau and Agyemang secu",
+      "publishedAt": "2026-12-07T06:14:40+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
       "title": "Government to resume construction work on Pwalugu Dam Project in 2027 – Mahama",
       "url": "https://www.ghanabusinessnews.com/2026/12/06/government-to-resume-construction-work-on-pwalugu-dam-project-in-2027-mahama/",
       "summary": "President John Dramani Mahama has announced that construction work on the stalled Multi-Purpose Dam Project at Pwalugu would begin next year. The post Government to resume construction work on Pwalugu Dam Project in 2027 – Mahama appeared first on Ghana Busine",
@@ -549,116 +589,68 @@
       "category": "Business news"
     },
     {
-      "title": "Ashaiman to relocate cattle traders to IDA enclave",
-      "url": "https://www.ghanabusinessnews.com/2026/12/06/ashaiman-to-relocate-cattle-traders-to-ida-enclave/",
-      "summary": "The Ashaiman Municipal Assembly (ASHMA) has allocated nearly four acres of land at the Irrigation Development Authority (IDA) enclave, near the Safisana area, for a cattle ranch and livestock market ahead of the anticipated closure of the Tulaku cattle market.",
-      "publishedAt": "2026-12-06T12:33:32+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Wadephul urges China and Pakistan to press Russia for peace in Ukraine Conflict",
-      "url": "https://www.ghanabusinessnews.com/2026/12/06/wadephul-urges-china-and-pakistan-to-press-russia-for-peace-in-ukraine-conflict/",
-      "summary": "German Foreign Minister Johann Wadephul is calling on China and Pakistan to step up their efforts to bring an end to Russia's war against Ukraine. The post Wadephul urges China and Pakistan to press Russia for peace in Ukraine Conflict appeared first on Ghana ",
-      "publishedAt": "2026-12-06T12:30:41+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "A source of great joy and meaning: My father’s final return to Germany",
-      "url": "https://www.ghanabusinessnews.com/2026/12/06/a-source-of-great-joy-and-meaning-my-fathers-final-return-to-germany/",
-      "summary": "On July 20, 1939, a placard with the number 5370 hanging around his neck, Kurt Eduard Lowenstein, the boy who would later become my father, boarded a train headed from Essen, Germany to safety and freedom in England. The post A source of great joy and meaning:",
-      "publishedAt": "2026-12-06T12:26:13+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Journey of resilience – A former intern’s story",
-      "url": "https://www.ghanabusinessnews.com/2026/12/05/journey-of-resilience-a-former-interns-story/",
-      "summary": "Some places give you a job. Others give you an education that no classroom can fully replicate. For me, Ghana Business News was both. The post Journey of resilience – A former intern’s story appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-05T23:39:27+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "18 years of truth-telling: The story of Ghana Business News",
-      "url": "https://www.ghanabusinessnews.com/2026/12/05/18-years-of-truth-telling-the-story-of-ghana-business-news/",
-      "summary": "“It was a cool December 6 evening in 2008. It was a Saturday. Not your usual weekend of rest. It was a full day for me. I have been going back and forth with Chris Bennet on going live,” Emmanuel K Dogbevi recalls. The post 18 years of truth-telling: The story",
-      "publishedAt": "2026-12-05T16:12:54+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Wealth must benefit society, not just business owners – Chief of Staff",
-      "url": "https://www.myjoyonline.com/wealth-must-benefit-society-not-just-business-owners-chief-of-staff/",
-      "summary": "Chief of Staff, Julius Debrah, has urged Ghanaian businesses to look beyond profit-making and ensure that the wealth they create also improves the lives of people and communities.",
-      "publishedAt": "2026-12-06T17:58:46+00:00",
+      "title": "Centre for Plant Medicine Research moves to establish Ghana’s first snake farm",
+      "url": "https://www.myjoyonline.com/centre-for-plant-medicine-research-moves-to-establish-ghanas-first-snake-farm/",
+      "summary": "The Centre for Plant Medicine Research (CPMR) at Mampong-Akuapem in the Eastern Region is in the process of establishing a sustainable snake farm in Ghana.",
+      "publishedAt": "2026-12-07T16:50:19+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "ROAACCU wins African award for youth financial literacy",
-      "url": "https://www.myjoyonline.com/roaaccu-wins-african-award-for-youth-financial-literacy/",
-      "summary": "The Rubber Outgrowers and Agents Association Co-operative Credit Union Ltd. (ROAACCU) has won a continental award for its efforts to promote financial literacy among children and young people.",
-      "publishedAt": "2026-12-06T14:01:52+00:00",
+      "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
+      "url": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
+      "summary": "Senior Consultant at Deloitte, farmer and agriculture enthusiast, Charles Antwi, is urging farmers to prioritise insurance and proper record-keeping to protect their investments and improve access to financing.",
+      "publishedAt": "2026-12-07T16:16:17+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "CPC outlines 15-month turnaround after inheriting $39m loan and GH¢245m tax debt",
-      "url": "https://www.myjoyonline.com/cpc-outlines-15-month-turnaround-after-inheriting-39m-loan-and-gh%c2%a2245m-tax-debt/",
-      "summary": "Cocoa Processing Company says it has cleared some outstanding debts, secured funding for factory upgrades and begun preparations to increase processing capacity as it works towards profitability. The Cocoa Processing Company PLC (CPC) says it has made signific",
-      "publishedAt": "2026-12-06T11:52:45+00:00",
+      "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
+      "url": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
+      "summary": "The American Chamber of Commerce, Ghana (AmCham Ghana), has held its 37th Annual Thanksgiving Dinner and Awards Night, bringing together investors, business leaders, policymakers, diplomats and corporate partners to celebrate collaboration and recognise contri",
+      "publishedAt": "2026-12-07T15:34:07+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "KGL Foundation marks 5 years, announces multi-million dollar fund to sustain its projects",
-      "url": "https://www.myjoyonline.com/kgl-foundation-marks-5-years-announces-multi-million-dollar-fund-to-sustain-its-projects/",
-      "summary": "The KGL Foundation is planning to set up a multi-million-dollar endowment fund to ensure its development projects continue to benefit Ghanaians long after its founders are gone. The fund will be financed largely through a significant portion of profits from KG",
-      "publishedAt": "2026-12-06T09:38:52+00:00",
+      "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
+      "url": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
+      "summary": "The former Executive Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, says the planned construction of the Pwalugu Multipurpose Dam alone will not be sufficient to address Ghana's agricultural production challenges.",
+      "publishedAt": "2026-12-07T15:18:56+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "BOPP Credit Union named Best Credit Union in Agricultural Financing at Pan-African FIAC Awards in Kigali",
-      "url": "https://www.myjoyonline.com/bopp-credit-union-named-best-credit-union-in-agricultural-financing-at-pan-african-fiac-awards-in-kigali/",
-      "summary": "The Benso Oil Palm Plantation Co-operative Credit Union Limited has won continental recognition for its support for farmers and agribusinesses, taking the Best Credit Union in Agricultural Financing award at the 2026 Pan-African Financial Inclusion Awards in K",
-      "publishedAt": "2026-12-06T06:35:19+00:00",
+      "title": "GRA intensifies tax compliance enforcement at various shopping malls in Accra",
+      "url": "https://www.myjoyonline.com/gra-intensifies-tax-compliance-enforcement-at-various-shopping-malls-in-accra/",
+      "summary": "The Ghana Revenue Authority (GRA) has intensified its tax compliance enforcement activities, targeting businesses operating in major shopping malls across Accra as part of efforts to improve compliance and ensure businesses meet their statutory obligations. Du",
+      "publishedAt": "2026-12-07T14:35:04+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Mponua Community Bank named Best Community Bank in Agriculture Finance at 2026 FIAC Awards in Kigali",
-      "url": "https://www.myjoyonline.com/mponua-community-bank-named-best-community-bank-in-agriculture-finance-at-2026-fiac-awards-in-kigali/",
-      "summary": "Mponua Community Bank has won a continental award for its contribution to agricultural financing, in recognition of its support for smallholder farmers, agribusinesses and rural enterprises. The bank was named Best Community Bank in Agriculture Finance at the ",
-      "publishedAt": "2026-12-06T06:04:00+00:00",
+      "title": "Aviation inspectors call for stronger collaboration with service providers to improve safety",
+      "url": "https://www.myjoyonline.com/aviation-inspectors-call-for-stronger-collaboration-with-service-providers-to-improve-safety/",
+      "summary": "The Aviation Safety Inspectors Association of Ghana is calling for stronger collaboration and communication between aviation safety inspectors and service providers to improve safety standards in the country’s aviation industry. The call follows a seminar and ",
+      "publishedAt": "2026-12-07T13:56:27+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Ghana’s Go Networking Organization LBG wins social impact award at Global Entrepreneurs Festival in Cairo",
-      "url": "https://www.myjoyonline.com/ghanas-go-networking-organization-lbg-wins-social-impact-award-at-global-entrepreneurs-festival-in-cairo/",
-      "summary": "The award recognises the organisation’s outstanding contribution to social change, particularly through its healthcare support, skills development, and job creation initiatives in underserved and remote communities.",
-      "publishedAt": "2026-12-05T23:34:46+00:00",
+      "title": "BoG probes currency issues",
+      "url": "https://www.myjoyonline.com/bog-probes-currency-issues/",
+      "summary": "The findings will inform measures to strengthen the Bank’s quality assurance processes, internal controls, and oversight of external service providers, in line with its commitment to professionalism, accountability and operational excellence.",
+      "publishedAt": "2026-12-07T13:45:57+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "ICU-Ghana, GAWU demand better wages and working conditions for banana workers",
-      "url": "https://www.myjoyonline.com/icu-ghana-gawu-demand-better-wages-and-working-conditions-for-banana-workers/",
-      "summary": "The Industrial and Commercial Workers' Union (ICU-Ghana) and the General Agricultural Workers' Union (GAWU) have called for improved wages and working conditions for workers in Ghana's banana industry, saying the sector's growth must translate into decent live",
-      "publishedAt": "2026-12-05T21:24:19+00:00",
+      "title": "Ghanaian coffee producers battle foreign competition, financing and labour constraints",
+      "url": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
+      "summary": "Local coffee producers are calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their operations. The producers say limited access to financing, inadequate skil",
+      "publishedAt": "2026-12-07T13:25:13+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
-    },
-    {
-      "title": "Receive news updates on the go.",
-      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline USD GHS Search",
-      "category": "Public FX fallback"
     },
     {
       "title": "Search results for cedi dollar",
@@ -675,6 +667,14 @@
       "publishedAt": null,
       "source": "MyJoyOnline USD GHS Search",
       "category": "Public FX fallback"
+    },
+    {
+      "title": "Cedi weakens marginally against US dollar, going for GH¢12.45 at forex bureaus, GH¢11.85 in interbank market",
+      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline USD GHS Search",
+      "category": "Public FX fallback"
     }
   ],
   "sources": [
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,7 +730,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,7 +739,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-06T19:06:16.625995+00:00"
+      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
     }
   ]
 }
