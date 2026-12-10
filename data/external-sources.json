@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T00:22:43.659661+00:00",
-  "generatedAtGhana": "2026-12-08T00:22:43.659661+00:00",
+  "generatedAt": "2026-12-10T01:21:01.293054+00:00",
+  "generatedAtGhana": "2026-12-10T01:21:01.293054+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
     "gseIndices": {
-      "asOf": "07/12/2026",
-      "composite": 13553.46,
-      "financialStocks": 6753.25,
+      "asOf": "09/12/2026",
+      "composite": 13533.42,
+      "financialStocks": 6752.09,
       "source": "Ghana Stock Exchange",
       "url": "https://gse.com.gh/"
     },
@@ -19,14 +19,14 @@
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 11.94,
+      "usdGhsMid": 11.85,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "07 Dec 2026",
-      "usdGhsBuying": 11.934,
-      "usdGhsSelling": 11.946
+      "asOf": "09 Dec 2026",
+      "usdGhsBuying": 11.8441,
+      "usdGhsSelling": 11.8559
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -229,7 +229,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.9400 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.8500 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -357,6 +357,70 @@
       "category": "Official macro"
     },
     {
+      "title": "Research & Insights",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Our Research Coverage",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Equity Research",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Fixed Income Analysis",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Economic Research",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Sector Analysis",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Research Publications",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Daily Market Summary",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
       "title": "daily equity market report",
       "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
       "summary": "",
@@ -397,7 +461,7 @@
       "category": "Investment research"
     },
     {
-      "title": "Moderate Credit Growth Limits Systemic Banking Sector Stress",
+      "title": "Global CLO Deteriorating Outlooks Driven by Leveraged Loan Defaults",
       "url": "https://www.fitchratings.com/",
       "summary": "",
       "publishedAt": null,
@@ -525,156 +589,92 @@
       "category": "Sovereign credit research"
     },
     {
-      "title": "Alcohol abuse on the rise among German children, study finds",
-      "url": "https://www.ghanabusinessnews.com/2026/12/07/alcohol-abuse-on-the-rise-among-german-children-study-finds/",
-      "summary": "Excessive alcohol consumption is a problem. And when children as young as ten end up in the hospital from drinking, DAK head Storm sees a warning sign. The post Alcohol abuse on the rise among German children, study finds appeared first on Ghana Business News ",
-      "publishedAt": "2026-12-07T15:28:28+00:00",
+      "title": "MTN cuts off Channel Partners: Did Prof. Adei warn us?",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/mtn-cuts-off-channel-partners-did-prof-adei-warn-us/",
+      "summary": "In May last year Ghanaian economist, Emeritus Prof. Stephen Adei raised concerns about what he called the \"unchecked growth\" of MTN Ghana and its potential threat to the Ghanaian economy. The post MTN cuts off Channel Partners: Did Prof. Adei warn us? appeared",
+      "publishedAt": "2026-12-09T19:42:22+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Banking on weak controls: Deutsche Bank report flagged gaps in Ecobank Nigeria’s anti-money laundering programme",
-      "url": "https://www.ghanabusinessnews.com/2026/12/07/banking-on-weak-controls-deutsche-bank-report-flagged-gaps-in-ecobank-nigerias-anti-money-laundering-programme/",
-      "summary": "A confidential Deutsche Bank due diligence report raised concerns about Ecobank Nigeria Limited's role as a financial gatekeeper, identifying potential deficiencies and weaknesses in controls designed to detect and prevent money laundering and other illicit fi",
-      "publishedAt": "2026-12-07T06:45:58+00:00",
+      "title": "President Mahama constitutes four-member task force to revive national airline",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/president-mahama-constitutes-four-member-task-force-to-revive-national-airline/",
+      "summary": "President John Dramani Mahama has constituted a four-member Presidential Task Force to develop an implementation plan for the establishment of a commercially viable national airline. The post President Mahama constitutes four-member task force to revive nation",
+      "publishedAt": "2026-12-09T19:16:35+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Sexual and Gender-Based Violence: Survivors in Uganda rebuild their lives through gardening",
-      "url": "https://www.ghanabusinessnews.com/2026/12/07/sexual-and-gender-based-violence-survivors-in-uganda-rebuild-their-lives-through-gardening/",
-      "summary": "Esther is 36 and a mother of seven. Esther is not her real name. For 11 years, she says, her life was shaped by violence inside the home, a place where safety should have been ordinary. The post Sexual and Gender-Based Violence: Survivors in Uganda rebuild the",
-      "publishedAt": "2026-12-07T06:36:02+00:00",
+      "title": "Ghana Anti-Corruption Coalition calls for operationalization of Witness Protection Agency",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/ghana-anti-corruption-coalition-calls-for-operationalization-of-witness-protection-agency/",
+      "summary": "The Ghana Anti-Corruption Coalition (GACC) has called for the Attorney General to expedite action for the urgent operationalization of the Witness Protection Agency to position the nation well in its fight against corruption. The post Ghana Anti-Corruption Coa",
+      "publishedAt": "2026-12-09T11:58:32+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Black Queens thrash Papua New Guinea to reach final phase of FIFA Women’s World Cup play-offs",
-      "url": "https://www.ghanabusinessnews.com/2026/12/07/black-queens-thrash-papua-new-guinea-to-reach-final-phase-of-fifa-womens-world-cup-play-offs/",
-      "summary": "The Black Queens of Ghana moved a step closer to qualifying for the 2027 FIFA Women's World Cup after a commanding 7-0 victory over Papua New Guinea secured their place in the final phase of the FIFA Women's World Cup Play-Off Tournament. The post Black Queens",
-      "publishedAt": "2026-12-07T06:16:58+00:00",
+      "title": "Anglican Bishops urge respect for constitutional term limits",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/anglican-bishops-urge-respect-for-constitutional-term-limits/",
+      "summary": "The Anglican Bishops of Ghana have cautioned religious leaders against prophecies suggesting that President John Dramani Mahama could serve beyond the constitutional two-term limit. The post Anglican Bishops urge respect for constitutional term limits appeared",
+      "publishedAt": "2026-12-09T07:19:50+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Gyau and Agyemang secure 2-0 victory for Kotoko over Hearts",
-      "url": "https://www.ghanabusinessnews.com/2026/12/07/gyau-and-agyemang-secure-2-0-victory-for-kotoko-over-hearts/",
-      "summary": "Kumasi Asante Kotoko ended their five-match winless run in the 2026/27 Ghana Premier League with a hard-fought 2-0 victory over arch-rivals Accra Hearts of Oak in their Match Week 13 encounter at the Baba Yara Stadium in Kumasi. The post Gyau and Agyemang secu",
-      "publishedAt": "2026-12-07T06:14:40+00:00",
+      "title": "Parliament approves €323.89m EIB financing facility for water, sanitation projects",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/parliament-approves-e323-89m-eib-financing-facility-for-water-sanitation-projects/",
+      "summary": "Parliament has adopted a resolution approving a €323.89 million financing package from the European Investment Bank (EIB) to support major water supply and sanitation projects in northern Ghana. The post Parliament approves €323.89m EIB financing facility for ",
+      "publishedAt": "2026-12-09T07:17:06+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Government to resume construction work on Pwalugu Dam Project in 2027 – Mahama",
-      "url": "https://www.ghanabusinessnews.com/2026/12/06/government-to-resume-construction-work-on-pwalugu-dam-project-in-2027-mahama/",
-      "summary": "President John Dramani Mahama has announced that construction work on the stalled Multi-Purpose Dam Project at Pwalugu would begin next year. The post Government to resume construction work on Pwalugu Dam Project in 2027 – Mahama appeared first on Ghana Busine",
-      "publishedAt": "2026-12-06T13:05:49+00:00",
+      "title": "Roads and Highways Ministry gets GH¢8.48b allocation for 2027 activities",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/roads-and-highways-ministry-gets-gh%c2%a28-48b-allocation-for-2027-activities/",
+      "summary": "Parliament has approved a sum of GH¢8.48 billion for the Ministry of Roads and Highways to implement its programmes and activities in the 2027 fiscal year. The post Roads and Highways Ministry gets GH¢8.48b allocation for 2027 activities appeared first on Ghan",
+      "publishedAt": "2026-12-09T07:13:55+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "NHIA licenses 27 private health insurance entities to boost UHC",
-      "url": "https://www.ghanabusinessnews.com/2026/12/06/nhia-licenses-27-private-health-insurance-entities-to-boost-uhc/",
-      "summary": "The National Health Insurance Authority (NHIA) has licensed 27 private health insurance entities to strengthen regulation, promote consumer confidence and expand access to healthcare as Ghana pursues Universal Health Coverage (UHC). The post NHIA licenses 27 p",
-      "publishedAt": "2026-12-06T13:03:24+00:00",
+      "title": "SSNIT to commence rebuilding La Palm Royal Beach Hotel",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/ssnit-to-commence-rebuilding-la-palm-royal-beach-hotel/",
+      "summary": "President John Dramani Mahama has announced that the Social Security and National Investment Trust (SSNIT) will commence the rebuilding of the La Palm Royal Beach Hotel into a modern hotel. The post SSNIT to commence rebuilding La Palm Royal Beach Hotel appear",
+      "publishedAt": "2026-12-09T07:10:40+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Dr David Kwabena Mensah is 2026 National Best Farmer",
-      "url": "https://www.ghanabusinessnews.com/2026/12/06/dr-david-kwabena-mensah-is-2026-national-best-farmer/",
-      "summary": "Dr David Kwabena Mensah of the Bole District of the Savannah Region has won the Overall National Best Farmer for 2026 at the 42nd National Farmers’ Day Celebration, which was held on the Campus of the University of Energy and Renewable Natural Resources (UNER)",
-      "publishedAt": "2026-12-06T12:53:57+00:00",
+      "title": "Ghana must proceed cautiously with plans on deep-sea gold mining – Dr Pokoo",
+      "url": "https://www.ghanabusinessnews.com/2026/12/09/ghana-must-proceed-cautiously-with-plans-on-deep-sea-gold-mining-dr-pokoo/",
+      "summary": "Dr John Pokoo, the Head of Programmes, Technology and Security at the Kofi Annan International Peacekeeping Training Centre (KAIPTC), has urged Ghana to exercise caution in its pursuit of deep-sea gold mining to prevent environmental degradation of the marine ",
+      "publishedAt": "2026-12-09T07:03:08+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Centre for Plant Medicine Research moves to establish Ghana’s first snake farm",
-      "url": "https://www.myjoyonline.com/centre-for-plant-medicine-research-moves-to-establish-ghanas-first-snake-farm/",
-      "summary": "The Centre for Plant Medicine Research (CPMR) at Mampong-Akuapem in the Eastern Region is in the process of establishing a sustainable snake farm in Ghana.",
-      "publishedAt": "2026-12-07T16:50:19+00:00",
+      "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
+      "url": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
+      "summary": "Fidelity Bank Ghana PLC has extended the closing date of its GH¢1.6 billion Initial Public Offering (IPO) by two working days, following disruptions to banking applications and digital payment services. The offer, which was originally scheduled to close at 4:0",
+      "publishedAt": "2026-12-09T23:15:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Farmers must insure businesses, keep proper records to attract investment – Consultant",
-      "url": "https://www.myjoyonline.com/farmers-must-insure-businesses-keep-proper-records-to-attract-investment-consultant/",
-      "summary": "Senior Consultant at Deloitte, farmer and agriculture enthusiast, Charles Antwi, is urging farmers to prioritise insurance and proper record-keeping to protect their investments and improve access to financing.",
-      "publishedAt": "2026-12-07T16:16:17+00:00",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software/",
+      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform.",
+      "publishedAt": "2026-12-09T21:42:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "AmCham Ghana holds 37th Thanksgiving Dinner and Awards Night to strengthen US-Ghana business ties",
-      "url": "https://www.myjoyonline.com/amcham-ghana-holds-37th-thanksgiving-dinner-and-awards-night-to-strengthen-us-ghana-business-ties/",
-      "summary": "The American Chamber of Commerce, Ghana (AmCham Ghana), has held its 37th Annual Thanksgiving Dinner and Awards Night, bringing together investors, business leaders, policymakers, diplomats and corporate partners to celebrate collaboration and recognise contri",
-      "publishedAt": "2026-12-07T15:34:07+00:00",
+      "title": "“Dead on arrival” – Dr Amin Adam casts doubt on 2027 Budget’s New Economy Programme",
+      "url": "https://www.myjoyonline.com/dead-on-arrival-dr-amin-adam-casts-doubt-on-2027-budgets-new-economy-programme/",
+      "summary": "Former Finance Minister Dr Mohammed Amin Adam has launched a blistering attack on government’s much-touted New Economy Programmer in the 2027 Budget, describing it as “dead on arrival” and a dangerous return to reckless borrowing.",
+      "publishedAt": "2026-12-09T18:39:53+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
-    },
-    {
-      "title": "One Pwalugu Dam not enough to boost food production – Nyaaba",
-      "url": "https://www.myjoyonline.com/one-pwalugu-dam-not-enough-to-boost-food-production-nyaaba/",
-      "summary": "The former Executive Director of the Peasant Farmers Association of Ghana, Dr Charles Nyaaba, says the planned construction of the Pwalugu Multipurpose Dam alone will not be sufficient to address Ghana's agricultural production challenges.",
-      "publishedAt": "2026-12-07T15:18:56+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "GRA intensifies tax compliance enforcement at various shopping malls in Accra",
-      "url": "https://www.myjoyonline.com/gra-intensifies-tax-compliance-enforcement-at-various-shopping-malls-in-accra/",
-      "summary": "The Ghana Revenue Authority (GRA) has intensified its tax compliance enforcement activities, targeting businesses operating in major shopping malls across Accra as part of efforts to improve compliance and ensure businesses meet their statutory obligations. Du",
-      "publishedAt": "2026-12-07T14:35:04+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Aviation inspectors call for stronger collaboration with service providers to improve safety",
-      "url": "https://www.myjoyonline.com/aviation-inspectors-call-for-stronger-collaboration-with-service-providers-to-improve-safety/",
-      "summary": "The Aviation Safety Inspectors Association of Ghana is calling for stronger collaboration and communication between aviation safety inspectors and service providers to improve safety standards in the country’s aviation industry. The call follows a seminar and ",
-      "publishedAt": "2026-12-07T13:56:27+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "BoG probes currency issues",
-      "url": "https://www.myjoyonline.com/bog-probes-currency-issues/",
-      "summary": "The findings will inform measures to strengthen the Bank’s quality assurance processes, internal controls, and oversight of external service providers, in line with its commitment to professionalism, accountability and operational excellence.",
-      "publishedAt": "2026-12-07T13:45:57+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Ghanaian coffee producers battle foreign competition, financing and labour constraints",
-      "url": "https://www.myjoyonline.com/ghanaian-coffee-producers-battle-foreign-competition-financing-and-labour-constraints/",
-      "summary": "Local coffee producers are calling for increased financial support, skills development and investment in the sector to help them compete with established foreign brands and expand their operations. The producers say limited access to financing, inadequate skil",
-      "publishedAt": "2026-12-07T13:25:13+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Search results for cedi dollar",
-      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline USD GHS Search",
-      "category": "Public FX fallback"
-    },
-    {
-      "title": "Chai Energy PLC offers investors a stable 7% US dollar linked return paid biannually in cedis",
-      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline USD GHS Search",
-      "category": "Public FX fallback"
-    },
-    {
-      "title": "Cedi weakens marginally against US dollar, going for GH¢12.45 at forex bureaus, GH¢11.85 in interbank market",
-      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline USD GHS Search",
-      "category": "Public FX fallback"
     }
   ],
   "sources": [
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,16 +730,16 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "SAS Finance Group Research",
       "url": "https://www.sasghana.com/brokerage/research",
       "category": "Investment research",
       "kind": "html",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-08T00:22:43.659661+00:00"
+      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
     }
   ]
 }
