@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T01:21:01.293054+00:00",
-  "generatedAtGhana": "2026-12-10T01:21:01.293054+00:00",
+  "generatedAt": "2026-12-11T04:14:49.961739+00:00",
+  "generatedAtGhana": "2026-12-11T04:14:49.961739+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
     "gseIndices": {
-      "asOf": "09/12/2026",
-      "composite": 13533.42,
-      "financialStocks": 6752.09,
+      "asOf": "10/12/2026",
+      "composite": 13640.5,
+      "financialStocks": 6784.25,
       "source": "Ghana Stock Exchange",
       "url": "https://gse.com.gh/"
     },
@@ -19,14 +19,14 @@
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 11.85,
+      "usdGhsMid": 11.96,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "09 Dec 2026",
-      "usdGhsBuying": 11.8441,
-      "usdGhsSelling": 11.8559
+      "asOf": "10 Dec 2026",
+      "usdGhsBuying": 11.954,
+      "usdGhsSelling": 11.966
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -229,7 +229,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.8500 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.9600 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -355,70 +355,6 @@
       "publishedAt": null,
       "source": "Ghana Statistical Service",
       "category": "Official macro"
-    },
-    {
-      "title": "Research & Insights",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
-    },
-    {
-      "title": "Our Research Coverage",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
-    },
-    {
-      "title": "Equity Research",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
-    },
-    {
-      "title": "Fixed Income Analysis",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
-    },
-    {
-      "title": "Economic Research",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
-    },
-    {
-      "title": "Sector Analysis",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
-    },
-    {
-      "title": "Research Publications",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
-    },
-    {
-      "title": "Daily Market Summary",
-      "url": "https://www.sasghana.com/brokerage/research",
-      "summary": "",
-      "publishedAt": null,
-      "source": "SAS Finance Group Research",
-      "category": "Investment research"
     },
     {
       "title": "daily equity market report",
@@ -589,92 +525,156 @@
       "category": "Sovereign credit research"
     },
     {
-      "title": "MTN cuts off Channel Partners: Did Prof. Adei warn us?",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/mtn-cuts-off-channel-partners-did-prof-adei-warn-us/",
-      "summary": "In May last year Ghanaian economist, Emeritus Prof. Stephen Adei raised concerns about what he called the \"unchecked growth\" of MTN Ghana and its potential threat to the Ghanaian economy. The post MTN cuts off Channel Partners: Did Prof. Adei warn us? appeared",
-      "publishedAt": "2026-12-09T19:42:22+00:00",
+      "title": "Rent advance proposal sparks debate over tenant protection and enforcement",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/rent-advance-proposal-sparks-debate-over-tenant-protection-and-enforcement/",
+      "summary": "A proposal to increase Ghana’s legal rent advance limit from six months to one year has renewed debate over housing affordability, with the National Tenants Union of Ghana (NATUG), warning that the change could deepen financial hardship before existing protect",
+      "publishedAt": "2026-12-10T11:59:19+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "President Mahama constitutes four-member task force to revive national airline",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/president-mahama-constitutes-four-member-task-force-to-revive-national-airline/",
-      "summary": "President John Dramani Mahama has constituted a four-member Presidential Task Force to develop an implementation plan for the establishment of a commercially viable national airline. The post President Mahama constitutes four-member task force to revive nation",
-      "publishedAt": "2026-12-09T19:16:35+00:00",
+      "title": "Africa must control mineral value chains to industrialise – Advocates",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/africa-must-control-mineral-value-chains-to-industrialise-advocates/",
+      "summary": "Critical minerals offer Africa a fresh opportunity for industrialisation, but only if governments secure greater control of resource value chains and negotiate stronger economic returns from extraction, resource governance advocates have said. The post Africa ",
+      "publishedAt": "2026-12-10T11:53:48+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Ghana Anti-Corruption Coalition calls for operationalization of Witness Protection Agency",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/ghana-anti-corruption-coalition-calls-for-operationalization-of-witness-protection-agency/",
-      "summary": "The Ghana Anti-Corruption Coalition (GACC) has called for the Attorney General to expedite action for the urgent operationalization of the Witness Protection Agency to position the nation well in its fight against corruption. The post Ghana Anti-Corruption Coa",
-      "publishedAt": "2026-12-09T11:58:32+00:00",
+      "title": "Mahama ties Ghana’s 2027 AU Chairmanship to 70 years of independence",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/mahama-ties-ghanas-2027-au-chairmanship-to-70-years-of-independence/",
+      "summary": "President John Dramani Mahama has linked Ghana's assumption of the African Union (AU) Chairmanship in 2027 to the continent's quest for economic emancipation, technological advancement, industrial competitiveness and institutional self-reliance. The post Maham",
+      "publishedAt": "2026-12-10T11:07:04+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Anglican Bishops urge respect for constitutional term limits",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/anglican-bishops-urge-respect-for-constitutional-term-limits/",
-      "summary": "The Anglican Bishops of Ghana have cautioned religious leaders against prophecies suggesting that President John Dramani Mahama could serve beyond the constitutional two-term limit. The post Anglican Bishops urge respect for constitutional term limits appeared",
-      "publishedAt": "2026-12-09T07:19:50+00:00",
+      "title": "Expert proposes lifetime ban for officials who abuse office",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/expert-proposes-lifetime-ban-for-officials-who-abuse-office/",
+      "summary": "Mr Richard Kumadoe, a Fraud Prevention Expert and Security Consultant, has called for stronger accountability measures in Ghana’s public sector, proposing a lifetime ban from political office for public officials found to have abused their positions. The post ",
+      "publishedAt": "2026-12-10T11:00:55+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Parliament approves €323.89m EIB financing facility for water, sanitation projects",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/parliament-approves-e323-89m-eib-financing-facility-for-water-sanitation-projects/",
-      "summary": "Parliament has adopted a resolution approving a €323.89 million financing package from the European Investment Bank (EIB) to support major water supply and sanitation projects in northern Ghana. The post Parliament approves €323.89m EIB financing facility for ",
-      "publishedAt": "2026-12-09T07:17:06+00:00",
+      "title": "Low fine payment compliance threatens TraffiTech roll-out – Minister",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/low-fine-payment-compliance-threatens-traffitech-roll-out-minister/",
+      "summary": "Alhaji Mohammed Mubarak Muntaka, Minister of the Interior, has raised concern about the growing non-compliance of TraffiTech fine payments by offenders, saying this could undermine the effectiveness of the technology-driven traffic management system. The post ",
+      "publishedAt": "2026-12-10T07:03:28+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Roads and Highways Ministry gets GH¢8.48b allocation for 2027 activities",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/roads-and-highways-ministry-gets-gh%c2%a28-48b-allocation-for-2027-activities/",
-      "summary": "Parliament has approved a sum of GH¢8.48 billion for the Ministry of Roads and Highways to implement its programmes and activities in the 2027 fiscal year. The post Roads and Highways Ministry gets GH¢8.48b allocation for 2027 activities appeared first on Ghan",
-      "publishedAt": "2026-12-09T07:13:55+00:00",
+      "title": "Stakeholders seek legal mandate for gas aggregator",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/stakeholders-seek-legal-mandate-for-gas-aggregator/",
+      "summary": "Stakeholders in Ghana's petroleum and energy sectors have called for the National Gas Aggregator's mandate to be formally established in law. The post Stakeholders seek legal mandate for gas aggregator appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-10T06:55:16+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "SSNIT to commence rebuilding La Palm Royal Beach Hotel",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/ssnit-to-commence-rebuilding-la-palm-royal-beach-hotel/",
-      "summary": "President John Dramani Mahama has announced that the Social Security and National Investment Trust (SSNIT) will commence the rebuilding of the La Palm Royal Beach Hotel into a modern hotel. The post SSNIT to commence rebuilding La Palm Royal Beach Hotel appear",
-      "publishedAt": "2026-12-09T07:10:40+00:00",
+      "title": "GFA sets out reasons behind Jonathan Mensah’s new Black Stars role",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/gfa-explains-jonathan-mensahs-black-stars-appointment/",
+      "summary": "The Ghana Football Association explained on Tuesday, 1 December 2026, its reasoning for appointing Jonathan Mensah as Black Stars Team Manager. GFA Communications Director Henry Asante Twum said the former defender's experience, leadership and lengthy service ",
+      "publishedAt": "2026-12-10T06:49:15+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Ghana must proceed cautiously with plans on deep-sea gold mining – Dr Pokoo",
-      "url": "https://www.ghanabusinessnews.com/2026/12/09/ghana-must-proceed-cautiously-with-plans-on-deep-sea-gold-mining-dr-pokoo/",
-      "summary": "Dr John Pokoo, the Head of Programmes, Technology and Security at the Kofi Annan International Peacekeeping Training Centre (KAIPTC), has urged Ghana to exercise caution in its pursuit of deep-sea gold mining to prevent environmental degradation of the marine ",
-      "publishedAt": "2026-12-09T07:03:08+00:00",
+      "title": "Obuasi SHTS Headmaster remanded over alleged rape of student",
+      "url": "https://www.ghanabusinessnews.com/2026/12/10/obuasi-shts-headmaster-remanded-over-alleged-rape-of-student/",
+      "summary": "The Bekwai District Court has remanded Zakaria Abdulai, the dismissed Headmaster of Obuasi Senior High Technical School, into Police custody over an alleged rape case. The post Obuasi SHTS Headmaster remanded over alleged rape of student appeared first on Ghan",
+      "publishedAt": "2026-12-10T06:41:17+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Fidelity Bank extends GH¢1.6bn IPO deadline to December 11",
-      "url": "https://www.myjoyonline.com/fidelity-bank-ipo-deadline-extended-december-11/",
-      "summary": "Fidelity Bank Ghana PLC has extended the closing date of its GH¢1.6 billion Initial Public Offering (IPO) by two working days, following disruptions to banking applications and digital payment services. The offer, which was originally scheduled to close at 4:0",
-      "publishedAt": "2026-12-09T23:15:00+00:00",
+      "title": "Savannah Region gets new Minerals Commission office complex as government unveils major mining reforms",
+      "url": "https://www.myjoyonline.com/savannah-region-gets-new-minerals-commission-office-complex-as-government-unveils-major-mining-reforms/",
+      "summary": "The Minister for Lands and Natural Resources, Emmanuel Armah-Kofi Buah, has commissioned a newly constructed Minerals Commission regional office complex in Bole in the Savannah Region, in a move aimed at bringing mineral-related services closer to mining commu",
+      "publishedAt": "2026-12-11T02:02:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "url": "https://www.myjoyonline.com/businesses-told-to-patch-systems-over-vulnerability-in-microsoft-software/",
-      "summary": "Businesses in the UK have been told to take \"immediate action\" over a \"critical vulnerability\" with a Microsoft software platform.",
-      "publishedAt": "2026-12-09T21:42:00+00:00",
+      "title": "Goal Mapping Africa Leadership Summit 2027 To equip African leaders to unlock human potential",
+      "url": "https://www.myjoyonline.com/goal-mapping-africa-leadership-summit-2027-to-equip-african-leaders-to-unlock-human-potential/",
+      "summary": "The Association of Ghana Industries (AGI) has called on small and medium-sized enterprises (SMEs) to embrace proper planning, goal setting and accountability as essential tools for business growth and economic development. The call was made by the Vice Preside",
+      "publishedAt": "2026-12-11T01:27:44+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "“Dead on arrival” – Dr Amin Adam casts doubt on 2027 Budget’s New Economy Programme",
-      "url": "https://www.myjoyonline.com/dead-on-arrival-dr-amin-adam-casts-doubt-on-2027-budgets-new-economy-programme/",
-      "summary": "Former Finance Minister Dr Mohammed Amin Adam has launched a blistering attack on government’s much-touted New Economy Programmer in the 2027 Budget, describing it as “dead on arrival” and a dangerous return to reckless borrowing.",
-      "publishedAt": "2026-12-09T18:39:53+00:00",
+      "title": "‘GDP is not about jobs’ – Deputy Government Statistician",
+      "url": "https://www.myjoyonline.com/gdp-is-not-about-jobs-deputy-government-statistician/",
+      "summary": "Deputy Government Statistician Francis Bright Mensah has defended Ghana’s economic growth figures, explaining that an expansion in Gross Domestic Product (GDP) does not necessarily translate into more jobs or improved livelihoods for ordinary Ghanaians.",
+      "publishedAt": "2026-12-10T23:32:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
+    },
+    {
+      "title": "Economic growth alone is no guarantee of job creation – Deputy Government Statistician",
+      "url": "https://www.myjoyonline.com/economic-growth-alone-is-no-guarantee-of-job-creation-deputy-government-statistician/",
+      "summary": "Deputy Government Statistician Francis Mensah says Ghana’s economic growth figures do not necessarily translate into job creation or improved livelihoods for ordinary Ghanaians.",
+      "publishedAt": "2026-12-10T22:57:00+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "GSS explains why strong economic growth may not mean more jobs",
+      "url": "https://www.myjoyonline.com/gss-explains-why-strong-economic-growth-may-not-mean-more-jobs/",
+      "summary": "The Ghana Statistical Service (GSS) has explained why strong economic growth figures may not necessarily translate into more jobs, higher incomes and improved living conditions for ordinary Ghanaians.",
+      "publishedAt": "2026-12-10T22:35:00+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Prof Azila-Gbettor proposes policy reforms to sustain family-owned businesses",
+      "url": "https://www.myjoyonline.com/prof-azila-gbettor-proposes-policy-reforms-to-sustain-family-owned-businesses/",
+      "summary": "The Dean of the Ho Technical University Business School, Prof. Maxwell Edem Azila-Gbettor, is calling for policy reforms to strengthen the governance of family-owned businesses and secure their survival across generations.",
+      "publishedAt": "2026-12-10T22:23:00+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Attijariwafa Bank’s 55.22% stake purchase triggers takeover offer for Société Générale Ghana shareholders",
+      "url": "https://www.myjoyonline.com/attijariwafa-banks-55-22-stake-purchase-triggers-takeover-offer-for-societe-generale-ghana-shareholders/",
+      "summary": "Attijariwafa Bank (AWB) has announced plans to acquire a 55.22% stake in Société Générale Ghana PLC (SGG) from SG Financial Services Holding, a transaction that will trigger a mandatory takeover offer to the bank's remaining shareholders. In a notice issued on",
+      "publishedAt": "2026-12-10T20:43:08+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Euroworld Projects wins Real Estate/Construction Company of the Year at Ghana Business Awards 2026",
+      "url": "https://www.myjoyonline.com/euroworld-projects-wins-real-estate-construction-company-of-the-year-at-ghana-business-awards-2026/",
+      "summary": "Euroworld Projects Limited has been named Real Estate/Construction Company of the Year at the 2026 Ghana Business Awards in recognition of its contribution to Ghana’s property development and construction industry. The award acknowledges the Accra-based compan",
+      "publishedAt": "2026-12-10T18:48:41+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Search results for cedi dollar",
+      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline USD GHS Search",
+      "category": "Public FX fallback"
+    },
+    {
+      "title": "GoldBod steps up dollar supply to ease pressure on cedi, targets additional $120m sale",
+      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline USD GHS Search",
+      "category": "Public FX fallback"
+    },
+    {
+      "title": "Goldbod’s weak grip softens cedi performance against dollar ahead of Christmas",
+      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline USD GHS Search",
+      "category": "Public FX fallback"
     }
   ],
   "sources": [
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,16 +730,16 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "SAS Finance Group Research",
       "url": "https://www.sasghana.com/brokerage/research",
       "category": "Investment research",
       "kind": "html",
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden",
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-10T01:21:01.293054+00:00"
+      "fetchedAt": "2026-12-11T04:14:49.961739+00:00"
     }
   ]
 }
