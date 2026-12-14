@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T02:37:33.699780+00:00",
-  "generatedAtGhana": "2026-12-13T02:37:33.699780+00:00",
+  "generatedAt": "2026-12-14T02:22:22.674928+00:00",
+  "generatedAtGhana": "2026-12-14T02:22:22.674928+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
@@ -293,6 +293,70 @@
       "category": "Official FX"
     },
     {
+      "title": "Ghana at a Glance",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
+      "title": "Upcoming Releases",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
+      "title": "Consumer Price Index (CPI)",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
+      "title": "Prime Building Cost Index (PBCI)",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
+      "title": "StatsBank 2.0 Release",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
+      "title": "Data Portals",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
+      "title": "StatsBank",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
+      "title": "Microdata Catalogue",
+      "url": "https://statsghana.gov.gh/",
+      "summary": "",
+      "publishedAt": null,
+      "source": "Ghana Statistical Service",
+      "category": "Official macro"
+    },
+    {
       "title": "daily equity market report",
       "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
       "summary": "",
@@ -461,6 +525,62 @@
       "category": "Sovereign credit research"
     },
     {
+      "title": "Volta Region records nearly 100 chieftaincy disputes – Deputy AG",
+      "url": "https://www.ghanabusinessnews.com/2026/12/13/volta-region-records-nearly-100-chieftaincy-disputes-deputy-ag/",
+      "summary": "Justice Srem Sai, Deputy Attorney-General, has identified the Volta Region as having nearly 100 chieftaincy disputes, warning that unresolved conflicts could undermine development. The post Volta Region records nearly 100 chieftaincy disputes – Deputy AG appea",
+      "publishedAt": "2026-12-13T08:50:27+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "NPP told to prioritise responsible political engagement over sensational political prophecies",
+      "url": "https://www.ghanabusinessnews.com/2026/12/13/npp-told-to-prioritise-responsible-political-engagement-over-sensational-political-prophecies/",
+      "summary": "Father Aaron Moses Ato Kwamina Eduah, Archdeacon of the Winneba Anglican diocese of Cape Coast has urged the New Patriotic Party (NPP), not to allow political prophecies to replace political responsibility. The post NPP told to prioritise responsible political",
+      "publishedAt": "2026-12-13T08:46:52+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Ghana deports Chinese national Aisha Huang after serving prison sentence",
+      "url": "https://www.ghanabusinessnews.com/2026/12/13/ghana-deports-chinese-national-aisha-huang-after-serving-prison-sentence/",
+      "summary": "Chinese national En Huang, popularly known as Aisha Huang, has been deported to China after serving a four-year, six-month prison sentence in Ghana. The post Ghana deports Chinese national Aisha Huang after serving prison sentence appeared first on Ghana Busin",
+      "publishedAt": "2026-12-13T08:39:49+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Parliament approves $42m BADEA facility for six STEM schools",
+      "url": "https://www.ghanabusinessnews.com/2026/12/13/parliament-approves-42m-badea-facility-for-six-stem-schools/",
+      "summary": "Parliament has approved a financing agreement between the Government of Ghana and the Arab Bank for Economic Development in Africa (BADEA) for the construction of six Science, Technology, Engineering and Mathematics (STEM) Senior High Schools across the countr",
+      "publishedAt": "2026-12-13T08:25:45+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "UN reaffirms support for Ghana’s decent work agenda",
+      "url": "https://www.ghanabusinessnews.com/2026/12/13/un-reaffirms-support-for-ghanas-decent-work-agenda/",
+      "summary": "The United Nations (UN) has reaffirmed its commitment to supporting Ghana’s implementation of the Decent Work Country Programme III (2026–2030). The post UN reaffirms support for Ghana’s decent work agenda appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-13T08:08:25+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Study links neighbourhood design to physical activity in Accra",
+      "url": "https://www.ghanabusinessnews.com/2026/12/13/study-links-neighbourhood-design-to-physical-activity-in-accra/",
+      "summary": "Neighbourhood design and pedestrian infrastructure may influence residents' participation in recreational physical activity in Accra, a study has found. The post Study links neighbourhood design to physical activity in Accra appeared first on Ghana Business Ne",
+      "publishedAt": "2026-12-13T07:49:05+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Demonstrations against far-right AfD across Germany",
+      "url": "https://www.ghanabusinessnews.com/2026/12/13/demonstrations-against-far-right-afd-across-germany/",
+      "summary": "Protests were planned across Germany on Saturday following the election of the first Alternative for Germany (AfD) state premier in Saxony-Anhalt. People went to the streets in different German cities - for example in Munich, Berlin and Hamburg. The post Demon",
+      "publishedAt": "2026-12-13T07:42:19+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
       "title": "77 military flights, 74% linked to campaigning: Corruption Watch raises questions over use of state aircraft",
       "url": "https://www.ghanabusinessnews.com/2026/12/12/77-military-flights-74-linked-to-campaigning-corruption-watch-raises-questions-over-use-of-state-aircraft/",
       "summary": "A major investigative report by Corruption Watch has raised serious questions about the use of Ghana Air Force aircraft during the 2024 presidential election year, revealing that 74 per cent of 77 flights involving Vice-President Dr. Mahamudu Bawumia and then ",
@@ -469,122 +589,66 @@
       "category": "Business news"
     },
     {
-      "title": "Boy who watched fishers sew nets is now helping map Africa’s ocean life",
-      "url": "https://www.ghanabusinessnews.com/2026/12/12/boy-who-watched-fishers-sew-nets-is-now-helping-map-africas-ocean-life/",
-      "summary": "“Why are you studying fisheries when you live by the ocean?” Oceanographer, Peter Teye Busumprah heard the question repeatedly when he announced his plans to study Fisheries Science. The post Boy who watched fishers sew nets is now helping map Africa’s ocean l",
-      "publishedAt": "2026-12-12T09:29:18+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "ICAG reviews foreign qualification exemptions, considers additional examinations",
-      "url": "https://www.ghanabusinessnews.com/2026/12/12/icag-reviews-foreign-qualification-exemptions-considers-additional-examinations/",
-      "summary": "The Institute of Chartered Accountants, Ghana (ICAG), is reviewing its exemption arrangements for holders of foreign professional accountancy qualifications and may require some applicants to undertake additional professional examinations before qualifying for",
-      "publishedAt": "2026-12-12T09:17:03+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "UDS rejects FISU decision to withdraw football title",
-      "url": "https://www.ghanabusinessnews.com/2026/12/12/uds-rejects-fisu-decision-to-withdraw-football-title/",
-      "summary": "The University for Development Studies (UDS) has rejected a decision by the International University Sports Federation (FISU) to strip it of its 2025 world university football title. The post UDS rejects FISU decision to withdraw football title appeared first ",
-      "publishedAt": "2026-12-12T09:12:12+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "ECOWAS Parliament ends session with call to turn resolutions into better living conditions",
-      "url": "https://www.ghanabusinessnews.com/2026/12/12/ecowas-parliament-ends-session-with-call-to-turn-resolutions-into-better-living-conditions/",
-      "summary": "The Second Ordinary Session of the Economic Community of West African States (ECOWAS) Parliament ended in Abuja on Wednesday, with a call to ensure parliamentary resolutions lead to measurable improvements in the lives of citizens across West Africa. The post ",
-      "publishedAt": "2026-12-12T09:08:39+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Rivers, rights and the cost of gold: Mining in Ghana on Human Rights Day",
-      "url": "https://www.ghanabusinessnews.com/2026/12/12/rivers-rights-and-the-cost-of-gold-mining-in-ghana-on-human-rights-day/",
-      "summary": "In a farming community in Ghana's mining belt, a farmer who once cultivated all year round now plants only in the rainy season, because the river/stream that fed his land has been destroyed. The post Rivers, rights and the cost of gold: Mining in Ghana on Huma",
-      "publishedAt": "2026-12-12T08:59:47+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Ghana steps up efforts to secure funding for climate adaptation",
-      "url": "https://www.ghanabusinessnews.com/2026/12/12/ghana-steps-up-efforts-to-secure-funding-for-climate-adaptation/",
-      "summary": "Ghana is stepping up efforts to mobilise funding to implement its climate adaptation plans, Dr Antwi-Boasiako Amoah, Director of Adaptation, Climate Resilience and Risk Management at the Environmental Protection Authority (EPA), has said. The post Ghana steps ",
-      "publishedAt": "2026-12-12T08:55:37+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "KATH records 30% reduction in maternal mortality",
-      "url": "https://www.ghanabusinessnews.com/2026/12/12/kath-records-30-reduction-in-maternal-mortality/",
-      "summary": "The Komfo Anokye Teaching Hospital (KATH) has recorded a 30 per cent reduction in maternal mortality, marking its most significant decline in nearly a decade. The post KATH records 30% reduction in maternal mortality appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-12T08:52:21+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Republic Bank–JoyNews Habitat Fair records massive turnout, strong sales on Day 2",
-      "url": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-records-massive-turnout-strong-sales-on-day-2/",
-      "summary": "The second day of the Republic Bank–JOYNEWS Habitat Fair has ended with massive patronage and impressive sales, as more members of the public thronged the State House forecourt in Accra to explore a wide range of products and services for their housing needs.",
-      "publishedAt": "2026-12-12T19:03:37+00:00",
+      "title": "Credit to private sector increased by 37.2% year-on-year to GH¢135.70bn in October 2026",
+      "url": "https://www.myjoyonline.com/credit-conditions-increased-by-37-2-year-on-year-to-gh%c2%a2135-70bn-in-october-2026/",
+      "summary": "Credit conditions in the banking sector improved in October 2026 relative to the previous year, supported by improved macroeconomic conditions. According to the Bank of Ghana, the expansion in banking sector credit continued, with lending activity increasingly",
+      "publishedAt": "2026-12-14T01:22:08+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "‘Guinea fowls flew to Burkina Faso’ claim: “It was a wicked lie to tarnish my image” — Mahama hits back",
-      "url": "https://www.myjoyonline.com/guinea-fowls-flew-to-burkina-faso-claim-it-was-a-wicked-lie-to-tarnish-my-image-mahama-hits-back/",
-      "summary": "President John Dramani Mahama has revisited the controversy surrounding the Savannah Accelerated Development Authority (SADA) guinea fowl project, describing claims that the birds flew from Ghana to Burkina Faso as a deliberate falsehood intended to damage his",
-      "publishedAt": "2026-12-12T16:25:00+00:00",
+      "title": "Money supply grows 20% in 10 months of 2026",
+      "url": "https://www.myjoyonline.com/money-supply-grows-20-in-10-months-of-2026/",
+      "summary": "The annual growth in broad money supply (M2+) increased to 20.5% in October 2026 from 8.2% in October 2025. This signalled more money in circulation. According to the November 2026 Monetary Policy Report (MPR), the increase in broad money growth was driven by ",
+      "publishedAt": "2026-12-14T01:06:58+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Atlantic Lithium takeover vote delayed as Lands Ministry consent remains outstanding",
-      "url": "https://www.myjoyonline.com/atlantic-lithium-takeover-vote-delayed-as-lands-ministry-consent-remains-outstanding/",
-      "summary": "Shareholders were due to vote on Monday on a US$210 million Chinese takeover of the company behind Ghana's first lithium mine. The vote is now off until next year, and one of the approvals still missing is in Accra.",
-      "publishedAt": "2026-12-12T15:44:21+00:00",
+      "title": "Eurobond repayments of US$590m, US$580m due on January 2 and July 2, 2027",
+      "url": "https://www.myjoyonline.com/eurobond-repayments-of-us590m-us580m-due-on-january-2-and-july-2-2027/",
+      "summary": "Eurobond repayments of US$590 million and US$580 million are due on January 2, 2027, and July 2, 2027, respectively. According to the Bank of Ghana, the government intends to pre-finance these obligations by settling the January 2027 Eurobond maturity and the ",
+      "publishedAt": "2026-12-13T23:51:09+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "MTN showcases home broadband solutions at Republic Bank–JOYNEWS Habitat Fair",
-      "url": "https://www.myjoyonline.com/mtn-showcases-home-broadband-solutions-at-republic-bank-joynews-habitat-fair/",
-      "summary": "MTN Ghana is using the Republic Bank–JOYNEWS Habitat Fair to showcase its home broadband solutions, highlighting the growing importance of reliable internet connectivity in modern homes.",
-      "publishedAt": "2026-12-12T15:33:01+00:00",
+      "title": "T-bills: Government fails to meet target again; yields on 91-day and one-year bills surge",
+      "url": "https://www.myjoyonline.com/t-bills-government-fails-to-meet-target-again-yields-on-91-day-and-one-year-bills-surge/",
+      "summary": "The government failed to meet its treasury bills target again as investor interest continued to fall short of expectations. According to the latest Bank of Ghana auction results, the government recorded about 8.0% undersubscription of the short-term instrument",
+      "publishedAt": "2026-12-13T23:22:26+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Republic Bank–JOYNEWS Habitat Fair Day 2: Patrons grab unbeatable deals on homes and building materials",
-      "url": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-day-2-patrons-grab-unbeatable-deals-on-homes-building-materials/",
-      "summary": "The second day of the 2026 Republic Bank–JOYNEWS Habitat Fair is underway at the State House forecourt in Accra, with prospective homeowners, property investors, builders and members of the public being urged to visit and take advantage of unbeatable prices, a",
-      "publishedAt": "2026-12-12T15:01:24+00:00",
+      "title": "PETROSOL wins three awards at 2026 Ghana Oil & Gas Awards",
+      "url": "https://www.myjoyonline.com/petrosol-wins-three-awards-at-2026-ghana-oil-gas-awards/",
+      "summary": "PETROSOL Platinum Energy PLC has picked up three awards at the 13th Ghana Oil & Gas Awards, adding to the company's growing profile in Ghana's downstream petroleum industry. The awards, presented at a ceremony at the Kempinski Hotel Gold Coast City in Accra on",
+      "publishedAt": "2026-12-13T22:44:28+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "ICAG reviews foreign accountancy qualifications, says membership and practice rights not automatic",
-      "url": "https://www.myjoyonline.com/icag-reviews-foreign-accountancy-qualifications-says-membership-and-practice-rights-not-automatic/",
-      "summary": "The Institute of Chartered Accountants, Ghana (ICAG) is undertaking a comprehensive review of its recognition and exemption arrangements for foreign professional accountancy qualifications, warning prospective students and holders of such qualifications that i",
-      "publishedAt": "2026-12-11T21:27:53+00:00",
+      "title": "ECOWAS biometric ID card to become valid travel document across West Africa from January 2027",
+      "url": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/",
+      "summary": "Travelling across West Africa could become easier from January 2027, with ECOWAS member states set to recognise the bloc's biometric identity card as a valid travel document at official border crossings. The arrangement will allow citizens of member states hol",
+      "publishedAt": "2026-12-13T22:30:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Societe Generale announces postponement of EGM until further notice",
-      "url": "https://www.myjoyonline.com/societe-generale-announces-postponement-of-egm-until-further-notice/",
-      "summary": "Societe Generale Bank has announced to all shareholders that the Extraordinary General Meeting (EGM)scheduled for Monday, 14th December 2026, has been postponed until further notice. This is coming a day after Moroccan Bank Attijariwafa bank S.A. (“AWB”) annou",
-      "publishedAt": "2026-12-11T18:51:45+00:00",
+      "title": "Republic Bank–JoyNews Habitat Fair closes after 3 days of massive patronage, strong sales and business deals",
+      "url": "https://www.myjoyonline.com/republic-bank-joynews-habitat-fair-closes-after-3-days-of-massive-patronage-strong-sales-and-business-deals/",
+      "summary": "The 2026 Republic Bank–JoyNews Habitat Fair has ended successfully after three days of massive patronage, strong sales and fruitful business engagements, bringing together exhibitors and members of the public in a major showcase of Ghana’s housing and construc",
+      "publishedAt": "2026-12-13T18:29:37+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Republic Bank–JoyNews Habitat Fair Day One ends with massive patronage; public urged to seize remaining opportunities",
-      "url": "https://www.myjoyonline.com/republic-bankjoynews-habitat-fair-day-one-ends-with-massive-patronage-public-urged-to-seize-remaining-opportunities/",
-      "summary": "The first day of the 2026 Republic Bank–JoyNews Habitat Fair has ended successfully, recording massive patronage as prospective homeowners, property investors and members of the public thronged the Forecourt of the State House in Accra to explore a wide range ",
-      "publishedAt": "2026-12-11T18:38:37+00:00",
+      "title": "FAO Director-General visits cocoa, fisheries facilities in Ghana, pays tribute to country’s first president",
+      "url": "https://www.myjoyonline.com/fao-director-general-visits-cocoa-fisheries-facilities-in-ghana-pays-tribute-to-countrys-first-president/",
+      "summary": "The Food and Agriculture Organization (FAO) Director-General Qu Dongyu on Thursday wrapped up a four-day visit to Ghana during which he made chocolate, met with several ministers, visited a tuna cannery and paid his respects to the country’s first president.",
+      "publishedAt": "2026-12-13T18:24:02+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -611,70 +675,6 @@
       "publishedAt": null,
       "source": "MyJoyOnline USD GHS Search",
       "category": "Public FX fallback"
-    },
-    {
-      "title": "Chai Energy PLC offers investors a stable 7% US dollar linked return paid biannually in cedis",
-      "url": "https://www.myjoyonline.com/?s=cedi+dollar",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline USD GHS Search",
-      "category": "Public FX fallback"
-    },
-    {
-      "title": "US Dollar to Ghanaian Cedis - Exchange Rate Today",
-      "url": "https://usd.currencyrate.today/ghs",
-      "summary": "",
-      "publishedAt": null,
-      "source": "CurrencyRate USD GHS",
-      "category": "Public FX fallback"
-    },
-    {
-      "title": "Convert US Dollar to Ghanaian Cedi",
-      "url": "https://usd.currencyrate.today/ghs",
-      "summary": "",
-      "publishedAt": null,
-      "source": "CurrencyRate USD GHS",
-      "category": "Public FX fallback"
-    },
-    {
-      "title": "Convert Ghanaian Cedi to US Dollar",
-      "url": "https://usd.currencyrate.today/ghs",
-      "summary": "",
-      "publishedAt": null,
-      "source": "CurrencyRate USD GHS",
-      "category": "Public FX fallback"
-    },
-    {
-      "title": "Historical Chart 1 USD/GHS",
-      "url": "https://usd.currencyrate.today/ghs",
-      "summary": "",
-      "publishedAt": null,
-      "source": "CurrencyRate USD GHS",
-      "category": "Public FX fallback"
-    },
-    {
-      "title": "Search results for GSE Composite Index",
-      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline GSE Search",
-      "category": "Public market fallback"
-    },
-    {
-      "title": "GSE Composite Index increased by 11% in July 2025 to record 43.03% year-to-date gain",
-      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline GSE Search",
-      "category": "Public market fallback"
-    },
-    {
-      "title": "Money Lab: What is GSE Composite Index?",
-      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline GSE Search",
-      "category": "Public market fallback"
     }
   ],
   "sources": [
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,16 +721,16 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Ghana Statistical Service",
       "url": "https://statsghana.gov.gh/",
       "category": "Official macro",
       "kind": "html",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,7 +739,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-13T02:37:33.699780+00:00"
+      "fetchedAt": "2026-12-14T02:22:22.674928+00:00"
     }
   ]
 }
