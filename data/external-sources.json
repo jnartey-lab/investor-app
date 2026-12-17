@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T04:57:52.070593+00:00",
-  "generatedAtGhana": "2026-12-16T04:57:52.070593+00:00",
+  "generatedAt": "2026-12-17T17:07:42.263416+00:00",
+  "generatedAtGhana": "2026-12-17T17:07:42.263416+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
@@ -13,20 +13,20 @@
     },
     "bankOfGhana": {
       "policyRate": 11.0,
-      "tBill91Day": 4.4896,
+      "tBill91Day": 4.7071,
       "inflation": 5.4,
       "source": "Bank of Ghana",
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 11.9,
+      "usdGhsMid": 11.93,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "15 Dec 2026",
-      "usdGhsBuying": 11.8941,
-      "usdGhsSelling": 11.906
+      "asOf": "17 Dec 2026",
+      "usdGhsBuying": 11.924,
+      "usdGhsSelling": 11.936
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -36,134 +36,6 @@
     }
   },
   "items": [
-    {
-      "title": "Building an efficient securities market for economic development",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "Stay updated with activities on the Ghana Stock Exchange",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "Ghana Stock Exchange",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "Data & Insights",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "GSE Composite Index (GSE-CI)",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "GSE Financial Stock Index (GSE-FSI)",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "Weekly Equities Summary",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "Index Performance",
-      "url": "https://gse.com.gh/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "Ghana Stock Exchange",
-      "category": "Official market data"
-    },
-    {
-      "title": "Companies Listed on the GSE",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
-    {
-      "title": "Main Market Companies",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
-    {
-      "title": "Exchange Traded Funds",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
-    {
-      "title": "Ghana Alternative Market Companies",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
-    {
-      "title": "Ghana Fixed Income Market (Corporate)",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
-    {
-      "title": "Quick Links",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
-    {
-      "title": "External Links",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
-    {
-      "title": "Reach out to us",
-      "url": "https://gse.com.gh/listed-companies/",
-      "summary": "",
-      "publishedAt": null,
-      "source": "GSE Listed Companies",
-      "category": "Official issuer universe"
-    },
     {
       "title": "Current Monetary Policy Rate (%)",
       "url": "https://www.bog.gov.gh/",
@@ -229,7 +101,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.9000 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.9300 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -355,6 +227,46 @@
       "publishedAt": null,
       "source": "Ghana Statistical Service",
       "category": "Official macro"
+    },
+    {
+      "title": "daily equity market report",
+      "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SIC Brokerage Daily Equity Market Report",
+      "category": "Investment research"
+    },
+    {
+      "title": "ABOUT US",
+      "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SIC Brokerage Daily Equity Market Report",
+      "category": "Investment research"
+    },
+    {
+      "title": "USEFUL LINKS",
+      "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SIC Brokerage Daily Equity Market Report",
+      "category": "Investment research"
+    },
+    {
+      "title": "Contact Us",
+      "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SIC Brokerage Daily Equity Market Report",
+      "category": "Investment research"
+    },
+    {
+      "title": "SOCIAL MEDIA",
+      "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SIC Brokerage Daily Equity Market Report",
+      "category": "Investment research"
     },
     {
       "title": "Digital Euro and Stablecoins Low Risk for European Bank Funding",
@@ -485,130 +397,130 @@
       "category": "Sovereign credit research"
     },
     {
-      "title": "Cedi maintains relative stability in 2026 despite reversal of last year’s gains",
-      "url": "https://www.ghanabusinessnews.com/2026/12/15/cedi-maintains-relative-stability-in-2026-despite-reversal-of-last-years-gains/",
-      "summary": "The Ghana cedi has maintained relative stability in the foreign exchange market in 2026 despite reversing the substantial gains recorded against major international currencies in 2025, the Bank of Ghana (BoG) has reported. The post Cedi maintains relative stab",
-      "publishedAt": "2026-12-15T06:18:58+00:00",
+      "title": "Over half of loans to agriculture, forestry and fishing sectors non-performing – BoG",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/over-half-of-loans-to-agriculture-forestry-and-fishing-sectors-non-performing-bog/",
+      "summary": "More than half of loans extended by Ghanaian banks to the agriculture, forestry and fishing sectors have become non-performing, raising concerns about credit risks and the sustainability of financing for activities within the sector. The post Over half of loan",
+      "publishedAt": "2026-12-17T08:17:54+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Ghana’s direct tax revenue outpaces VAT growth in 2026 raking in GH¢79.76b",
-      "url": "https://www.ghanabusinessnews.com/2026/12/15/ghanas-direct-tax-revenue-outpaces-vat-growth-in-2026-raking-in-gh%c2%a279-76b/",
-      "summary": "Ghana’s direct tax revenue grew by 26.9 per cent in the first nine months of 2026, outpacing the 18.1 per cent growth in domestic Value Added Tax (VAT) collections, according to the Bank of Ghana (BoG). The post Ghana’s direct tax revenue outpaces VAT growth i",
-      "publishedAt": "2026-12-15T06:16:32+00:00",
+      "title": "Parliament approves visa exemption agreement between Ghana and Belarus",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/parliament-approves-visa-exemption-agreement-between-ghana-and-belarus/",
+      "summary": "Parliament has adopted a resolution for the ratification of an agreement between the Government of Ghana and the Government of Belarus on visa exemption for holders of diplomatic and service passports. The post Parliament approves visa exemption agreement betw",
+      "publishedAt": "2026-12-17T08:10:12+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "APN urges African leaders to accelerate free movement, adoption of African passport",
-      "url": "https://www.ghanabusinessnews.com/2026/12/15/apn-urges-african-leaders-to-accelerate-free-movement-adoption-of-african-passport/",
-      "summary": "The Africa Prosperity Network (APN) has called on African governments to demonstrate greater political commitment towards the introduction of a common African passport, to facilitate free movement, trade and economic integration across the continent. The post ",
-      "publishedAt": "2026-12-15T06:13:07+00:00",
+      "title": "Removal of “Big Six” portraits from new banknotes not politically motivated – Governor",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/removal-of-big-six-portraits-from-new-banknotes-not-politically-motivated-governor/",
+      "summary": "Dr Johnson Pandit Asiama, Governor of the Bank of Ghana (BoG), has dismissed suggestions of political interference in the removal of the portraits of the “Big Six” from the new Heritage Series banknotes, insisting that the decision was not politically motivate",
+      "publishedAt": "2026-12-17T07:42:03+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Police arrest 50 in Western Central Region",
-      "url": "https://www.ghanabusinessnews.com/2026/12/15/police-arrest-50-in-western-central-region/",
-      "summary": "A total of 250 suspects, comprising males and females between the ages 18 and 52, have been arrested by the Western Central Regional Police Command in an intelligence led swoop ahead of the yuletide. The post Police arrest 50 in Western Central Region appeared",
-      "publishedAt": "2026-12-15T06:04:25+00:00",
+      "title": "Ghana Chamber of Mines calls for refinery incentives to secure LBMA certification",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/ghana-chamber-of-mines-calls-for-refinery-incentives-to-secure-lbma-certification/",
+      "summary": "The Ghana Chamber of Mines has urged the Government to provide incentives to local gold refineries to enhance their competitiveness and accelerate Ghana’s quest to secure certification from the London Bullion Market Association (LBMA). The post Ghana Chamber o",
+      "publishedAt": "2026-12-17T07:37:43+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Galamsey’s impact: Deadly mining pits, dying farms",
-      "url": "https://www.ghanabusinessnews.com/2026/12/15/galamseys-impact-deadly-mining-pits-dying-farms/",
-      "summary": "Okroase was once known for its lush greenery and fertile farmlands. Today, deep, gaping pits scar its landscape. The post Galamsey’s impact: Deadly mining pits, dying farms appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-15T05:59:40+00:00",
+      "title": "Parliamentary Committees do not need ministers’ permission to summon agencies – Bagbin",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/parliamentary-committees-do-not-need-ministers-permission-to-summon-agencies-bagbin/",
+      "summary": "The Speaker of Parliament, Mr Alban Sumana Kingsford Bagbin, has stated that Parliamentary Committees do not require permission or clearance from ministers before summoning agencies or employees under their respective ministries to appear before them. The post",
+      "publishedAt": "2026-12-17T07:32:47+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Ghana Parliament passes Anti-LGBTQ+ Bill for the second time",
-      "url": "https://www.ghanabusinessnews.com/2026/12/15/ghana-parliament-passes-anti-lgbtq-bill-for-the-second-time/",
-      "summary": "The Ghana Parliament on Monday passed the Human Sexual Rights and Family Values Bill, 2025, popularly known as the Anti-LGBTQ+ Bill, following its third reading. The post Ghana Parliament passes Anti-LGBTQ+ Bill for the second time appeared first on Ghana Busi",
-      "publishedAt": "2026-12-15T05:54:04+00:00",
+      "title": "Enam blends spirituality with contemporary grooves on ‘Hadzivodushi 12:12’",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/enam-blends-spirituality-with-contemporary-grooves-on-hadzivodushi-1212/",
+      "summary": "Afro-spiritual singer Enam has taken a bold step towards preserving African cultural identity through music with the release of her debut album, Hadzivodushi 12:12. The post Enam blends spirituality with contemporary grooves on ‘Hadzivodushi 12:12’ appeared fi",
+      "publishedAt": "2026-12-17T07:28:27+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Minister announces proposed 1,450MW power plant for Central Region",
-      "url": "https://www.ghanabusinessnews.com/2026/12/14/minister-announces-proposed-1450mw-power-plant-for-central-region/",
-      "summary": "Dr Cassiel Ato Baah Forson, Minister of Finance, has described the government’s proposed 1,450-megawatt (MW) power plant at Kafodzidzi-Abrobeano in the Central Region as a major investment expected to boost electricity generation and stimulate industrial devel",
-      "publishedAt": "2026-12-14T07:02:58+00:00",
+      "title": "Lower Volta dredgers seek government support to create 7,000 jobs, tackle galamsey",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/lower-volta-dredgers-seek-government-support-to-create-7000-jobs-tackle-galamsey/",
+      "summary": "The Lower Volta Association of Small Scale Miners and Farmers has appealed to the government to allocate portions of the Lower Volta for regulated sand dredging and other economic activities, saying the initiative could create an estimated 7,000 direct and ind",
+      "publishedAt": "2026-12-17T07:24:25+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Minister warns teachers against using their positions to exploit students",
-      "url": "https://www.ghanabusinessnews.com/2026/12/14/minister-warns-teachers-against-using-their-positions-to-exploit-students/",
-      "summary": "Mr Haruna Iddrisu, the Minister of Education, has warned that teachers who use their authority to sexually abuse students will face severe sanctions. The post Minister warns teachers against using their positions to exploit students appeared first on Ghana Bus",
-      "publishedAt": "2026-12-14T06:58:48+00:00",
+      "title": "UNESCO funds WRC project to address Odaw Basin irrigation risks",
+      "url": "https://www.ghanabusinessnews.com/2026/12/17/unesco-funds-wrc-project-to-address-odaw-basin-irrigation-risks/",
+      "summary": "The United Nations Educational, Scientific and Cultural Organisation (UNESCO) has provided $20,000 seed funding to the Water Resources Commission (WRC) for a project to address irrigation water quality risks in the Odaw River Basin. The post UNESCO funds WRC p",
+      "publishedAt": "2026-12-17T07:19:44+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Republic Bank and Atlantic Meridian EV partner to advance sustainable finance and electric mobility in Ghana",
-      "url": "https://www.myjoyonline.com/republic-bank-and-atlantic-meridian-ev-partner-to-advance-sustainable-finance-and-electric-mobility-in-ghana/",
-      "summary": "Republic Bank (Ghana) PLC has signed a Memorandum of Understanding (MoU) with Atlantic Meridian EV (AMEV) to support electric mobility in Ghana, reinforcing the Bank’s commitment to Sustainable Development Goal (SDG 13) , climate action and responsible banking",
-      "publishedAt": "2026-12-16T01:16:56+00:00",
+      "title": "5 Banks tighten grip on lending as GCB surges",
+      "url": "https://www.myjoyonline.com/5-banks-tighten-grip-on-lending-as-gcb-surges/",
+      "summary": "Ghana's five biggest lenders tightened their grip on bank credit in the year by September, driven largely by a surge at GCB Bank, a PwC Ghana report showed, as the industry stepped up lending in response to falling interest rates and a deadline to cut bad loan",
+      "publishedAt": "2026-12-17T16:54:19+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Total value of secured credit increased by 92% to GH¢37.8bn in quarter 3, 2026 – BoG",
-      "url": "https://www.myjoyonline.com/total-value-of-secured-credit-increased-by-92-to-gh%c2%a237-8bn-in-quarter-3-2026-bog/",
-      "summary": "The total value of secured credit advanced and registered in the 3rd quarter of 2026 amounted to GH¢37.8 billion, according to the 3rd Quarter 2026 Collateral Registry Quarterly Brief. This reflected a substantial year-on-year expansion of 92.8% compared to GH",
-      "publishedAt": "2026-12-15T21:56:12+00:00",
+      "title": "Mahama’s New City Project envisioned as global economic and financial hub – Dr. Ato Forson",
+      "url": "https://www.myjoyonline.com/mahamas-new-city-project-envisioned-as-global-economic-and-financial-hub-dr-ato-forson/",
+      "summary": "Finance Minister Dr. Cassiel Ato Forson has held a meeting with David Ofosu-Dorte, Founder, Senior Partner and Executive Chairman of AB & David Africa, and the team working on President John Dramani Mahama’s New City Project. In a social media post accompanied",
+      "publishedAt": "2026-12-17T14:13:35+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Total number of security registrations declines by 18% to 106,314 in quarter 3, 2026 – BoG",
-      "url": "https://www.myjoyonline.com/total-number-of-security-registrations-declines-by-18-to-106314-in-quarter-3-2026-bog/",
-      "summary": "The total number of security registrations declined by 18.4%, from 130,269 in the third quarter of 2025 to 106,314 in the third quarter of 2026, according to the 3rd Quarter 2026 Collateral Registry Quarterly Brief. This was driven by Savings and Loans (S&Ls),",
-      "publishedAt": "2026-12-15T21:20:59+00:00",
+      "title": "Simon Essilfie assumes leadership of Explorco ahead of Voltaian Basin exploration well",
+      "url": "https://www.myjoyonline.com/simon-essilfie-assumes-leadership-of-explorco-ahead-of-voltaian-basin-exploration-well/",
+      "summary": "Simon Essilfie has assumed office as acting Managing Director of GNPC Exploration and Production Limited (Explorco), the upstream subsidiary of the Ghana National Petroleum Corporation (GNPC). His appointment, announced by Explorco, was made by the President. ",
+      "publishedAt": "2026-12-17T13:49:26+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "TCDA announces GH¢12.00 per kilogramme as minimum producer price for raw cashew nuts",
-      "url": "https://www.myjoyonline.com/tcda-announces-gh%c2%a212-00-per-kilogramme-as-minimum-producer-price-for-raw-cashew-nuts/",
-      "summary": "The Tree Crops Development Authority (TCDA) has announced a minimum producer price of GH¢12.00 per kilogram for raw cashew nuts (RCN) for the 2026/2027 crop season.",
-      "publishedAt": "2026-12-15T21:03:53+00:00",
+      "title": "Lack of trusted investment guidance inspired Ghana Property & Lifestyle Expo – Co-founders",
+      "url": "https://www.myjoyonline.com/lack-of-trusted-investment-guidance-inspired-ghana-property-lifestyle-expo-co-founders/",
+      "summary": "The co-founders of the Ghana Property & Lifestyle Expo, Anna Agyekum and Victoria Agyekum, have revealed that the lack of reliable guidance for Ghanaians seeking to invest in the country’s property market inspired the establishment of the platform a decade ago",
+      "publishedAt": "2026-12-17T11:17:34+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "GLICO Life marks 40 years with renewed commitment to claims payment, digital innovation",
-      "url": "https://www.myjoyonline.com/glico-life-marks-40-years-with-renewed-commitment-to-claims-payment-digital-innovation/",
-      "summary": "GLICO Life Insurance Limited has launched its 40th anniversary celebrations, marking four decades of providing financial protection to Ghanaian families and reinforcing its commitment to expanding insurance access across the country. The launch, was under the ",
-      "publishedAt": "2026-12-15T19:22:00+00:00",
+      "title": "Paper Merchant launches media credibility index, storytelling awards",
+      "url": "https://www.myjoyonline.com/paper-merchant-launches-media-credibility-index-storytelling-awards/",
+      "summary": "Paper Merchant Global Communications has introduced two initiatives aimed at strengthening public trust in Ghana's media and promoting emerging storytelling talent. The initiatives, dubbed the Media Trust and Credibility Index (MTCI) and The Bannerman Awards, ",
+      "publishedAt": "2026-12-17T10:14:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "GhIE urges newly inducted engineers to put public interest above financial gain",
-      "url": "https://www.myjoyonline.com/ghie-urges-newly-inducted-engineers-to-put-public-interest-above-financial-gain/",
-      "summary": "President of the Ghana Institution of Engineering (GhIE), Ing. Ludwig Annang Hesse, has urged newly inducted engineers to prioritise public welfare, professional responsibility and ethical practice over financial gain in the discharge of their duties. He says ",
-      "publishedAt": "2026-12-15T19:15:18+00:00",
+      "title": "After 23 years of postponements, Bawumia urges ECOWAS to drop elusive ECO for digital payment system",
+      "url": "https://www.myjoyonline.com/after-23-years-of-postponements-bawumia-urges-ecowas-to-drop-elusive-eco-for-digital-payment-system-2/",
+      "summary": "After more than two decades of missed deadlines, Dr Mahamudu Bawumia says it is time for ECOWAS to abandon the pursuit of a single regional currency, the ECO. The 2028 NPP flagbearer made the call in a Facebook post on Wednesday, December 16, arguing that the ",
+      "publishedAt": "2026-12-17T08:17:27+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Cedi depreciation expected to push petrol and LPG prices up despite lower global prices – COMAC",
-      "url": "https://www.myjoyonline.com/cedi-depreciation-expected-to-push-petrol-and-lpg-prices-up-despite-lower-global-prices-comac/",
-      "summary": "The Chamber of Oil Marketing Companies (COMAC) has revealed the projected increase in price Petrol and LPG were largely influenced by the cedi’s depreciation against the dollar over the past weeks. The Price of Petrol is expected to rise by 0.57% from the curr",
-      "publishedAt": "2026-12-15T17:00:00+00:00",
+      "title": "BoG Governor addresses Heritage Series concerns and outlines corrective measures",
+      "url": "https://www.myjoyonline.com/bog-governor-addresses-heritage-series-concerns-and-outlines-corrective-measures/",
+      "summary": "The Governor of the Bank of Ghana (BoG), Dr Johnson Pandit Asiama, has addressed concerns surrounding the Heritage Series during his parliamentary engagement. He explained the circumstances of the GH¢5 spelling error and the measures being taken in response.",
+      "publishedAt": "2026-12-17T08:13:19+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Sam Jonah warns youth unemployment threatens national security, calls for urgent public service reforms",
-      "url": "https://www.myjoyonline.com/sam-jonah-warns-youth-unemployment-threatens-national-security-calls-for-urgent-public-service-reforms/",
-      "summary": "Business leader Sir Sam Jonah has warned that Ghana’s national security could be at risk if urgent action is not taken to create jobs, particularly for the country’s growing youth population. He made the warning at the Annual Conference of the Ghana Public Ser",
-      "publishedAt": "2026-12-15T16:50:41+00:00",
+      "title": "Security, functionality and national heritage inform Ghana’s new banknote designs – BoG Governor",
+      "url": "https://www.myjoyonline.com/security-functionality-and-national-heritage-inform-ghanas-new-banknote-designs/",
+      "summary": "The Governor of the Bank of Ghana (BoG), Dr. Johnson Asiama has said Ghana’s Heritage Series banknotes bring together currency security, practical functionality and the recognition of national figures whose contributions span different areas of the country’s d",
+      "publishedAt": "2026-12-17T07:47:23+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -675,6 +587,94 @@
       "publishedAt": null,
       "source": "CurrencyRate USD GHS",
       "category": "Public FX fallback"
+    },
+    {
+      "title": "Search results for GSE Composite Index",
+      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline GSE Search",
+      "category": "Public market fallback"
+    },
+    {
+      "title": "GSE Composite Index increased by 11% in July 2025 to record 43.03% year-to-date gain",
+      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline GSE Search",
+      "category": "Public market fallback"
+    },
+    {
+      "title": "Money Lab: What is GSE Composite Index?",
+      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline GSE Search",
+      "category": "Public market fallback"
+    },
+    {
+      "title": "GSE-Composite Index makes gains",
+      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline GSE Search",
+      "category": "Public market fallback"
+    },
+    {
+      "title": "Search results for Ghana policy rate",
+      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline Policy Rate Search",
+      "category": "Public macro fallback"
+    },
+    {
+      "title": "Bank of Ghana policy rate now 15%",
+      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline Policy Rate Search",
+      "category": "Public macro fallback"
+    },
+    {
+      "title": "Mahama’s industrial policy that generates employment: Ghana’s bet to multiply jobs in cashew nut supply chain",
+      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline Policy Rate Search",
+      "category": "Public macro fallback"
+    },
+    {
+      "title": "Agriculture as a strategic pillar in Ghana’s New Economy policy: Prospects, challenges and implications for educational planning",
+      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline Policy Rate Search",
+      "category": "Public macro fallback"
+    },
+    {
+      "title": "Search results for 91-day treasury bill rate",
+      "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline Treasury Bill Search",
+      "category": "Public macro fallback"
+    },
+    {
+      "title": "Kwasi Prempeh’s ‘stupid bill’ comment not an attack on Parliament – Kwame Owusu Darko",
+      "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline Treasury Bill Search",
+      "category": "Public macro fallback"
+    },
+    {
+      "title": "African parliaments must demand funding for national AI strategies – Bandim",
+      "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
+      "summary": "",
+      "publishedAt": null,
+      "source": "MyJoyOnline Treasury Bill Search",
+      "category": "Public macro fallback"
     }
   ],
   "sources": [
@@ -683,27 +683,27 @@
       "url": "https://gse.com.gh/",
       "category": "Official market data",
       "kind": "html",
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden",
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "GSE Listed Companies",
       "url": "https://gse.com.gh/listed-companies/",
       "category": "Official issuer universe",
       "kind": "html",
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden",
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
       "url": "https://disclosure.gse.com.gh:8443/",
       "category": "Official disclosures",
       "kind": "html",
-      "ok": true,
-      "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden",
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,7 +730,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,16 +739,16 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
       "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
       "category": "Investment research",
       "kind": "html",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-16T04:57:52.070593+00:00"
+      "fetchedAt": "2026-12-17T17:07:42.263416+00:00"
     }
   ]
 }
