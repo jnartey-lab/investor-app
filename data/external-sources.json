@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:59:30.627054+00:00",
-  "generatedAtGhana": "2026-12-20T15:59:30.627054+00:00",
+  "generatedAt": "2026-12-21T20:06:41.453516+00:00",
+  "generatedAtGhana": "2026-12-21T20:06:41.453516+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
@@ -13,20 +13,20 @@
     },
     "bankOfGhana": {
       "policyRate": 11.0,
-      "tBill91Day": 4.7071,
+      "tBill91Day": 4.7723,
       "inflation": 5.4,
       "source": "Bank of Ghana",
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 12.0,
+      "usdGhsMid": 12.0275,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "18 Dec 2026",
-      "usdGhsBuying": 11.994,
-      "usdGhsSelling": 12.006
+      "asOf": "21 Dec 2026",
+      "usdGhsBuying": 12.0215,
+      "usdGhsSelling": 12.0335
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -101,7 +101,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 12.0000 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 12.0275 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -397,6 +397,62 @@
       "category": "Sovereign credit research"
     },
     {
+      "title": "‘Ticket number 20000’ wins GH¢5m ultimate prize in The Luckiest Season Four draw",
+      "url": "https://www.ghanabusinessnews.com/2026/12/21/ticket-number-20000-wins-gh%c2%a25m-ultimate-prize-in-the-luckiest-season-four-draw/",
+      "summary": "Ticket number “20000” has emerged as the winning ticket for the GH¢5 million ultimate cash prize in the fourth season of The Luckiest live draw, organised by GeniusLoci International and regulated by the National Lottery Authority (NLA). The post ‘Ticket numbe",
+      "publishedAt": "2026-12-21T07:51:22+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Perseus Mining awards scholarship to 180 tertiary students for 26/27 academic year",
+      "url": "https://www.ghanabusinessnews.com/2026/12/21/perseus-mining-awards-scholarship-to-180-tertiary-students-for-26-27-academic-year/",
+      "summary": "Perseus Mining Ghana Limited (PMGL) has awarded scholarships to 180 brilliant but needy tertiary students from its host and catchment communities for the 2026/2027 academic year. The post Perseus Mining awards scholarship to 180 tertiary students for 26/27 aca",
+      "publishedAt": "2026-12-21T07:29:33+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "When ministerial power overrides accountability: The ILGS Governing Council and the unfinished quest for justice",
+      "url": "https://www.ghanabusinessnews.com/2026/12/21/when-ministerial-power-overrides-accountability-the-ilgs-governing-council-and-the-unfinished-quest-for-justice/",
+      "summary": "How an alleged ministerial intervention stalled an institutional investigation, weakened the authority of a Governing Council and raised troubling questions about the Mahama administration’s anti-corruption commitment. The post When ministerial power overrides",
+      "publishedAt": "2026-12-21T07:15:48+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Low trade insurance uptake exposes Ghanaian businesses to risks – Expert",
+      "url": "https://www.ghanabusinessnews.com/2026/12/21/low-trade-insurance-uptake-exposes-ghanaian-businesses-to-risks-expert/",
+      "summary": "Mr. Samuel Boakye Opoku, Co-founder of Koutana Technologies, has disclosed that low uptake of trade insurance is exposing businesses involved in cross-border commerce to financial risks when goods are lost or damaged in transit. The post Low trade insurance up",
+      "publishedAt": "2026-12-21T07:10:35+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "PAPSS can reduce cost of intra-African trade – Fintech operator",
+      "url": "https://www.ghanabusinessnews.com/2026/12/21/papss-can-reduce-cost-of-intra-african-trade-fintech-operator/",
+      "summary": "Mr Frank Anwelle, a Fintech Operator, has said that the Pan-African Payment and Settlement System (PAPSS) has the potential to reduce the cost of doing business across African countries by enabling payments in local currencies. The post PAPSS can reduce cost o",
+      "publishedAt": "2026-12-21T07:08:25+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Fintech innovations said to reduce cost, delays in cross-border payments",
+      "url": "https://www.ghanabusinessnews.com/2026/12/21/fintech-innovations-said-to-reduce-cost-delays-in-cross-border-payments/",
+      "summary": "Two speakers participating in a discussion on the evolution of cross-border payments and international trade have said the future of the sector would depend on improving interoperability among payment systems, regulatory compliance and transaction security. Th",
+      "publishedAt": "2026-12-21T07:06:06+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Trade minister urges Ghanaians to patronise made-in-Ghana products",
+      "url": "https://www.ghanabusinessnews.com/2026/12/21/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products/",
+      "summary": "Mrs Elizabeth Ofosu-Adjare, the Minister of Trade, Agribusiness and Industry, has urged Ghanaians to increase patronage of locally manufactured products to support industrialisation, create jobs and strengthen the country’s export capacity. The post Trade mini",
+      "publishedAt": "2026-12-21T06:54:13+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
       "title": "Promoting green mobility, penalising green choices: A citizen’s experience of Ghana import regime",
       "url": "https://www.ghanabusinessnews.com/2026/12/20/promoting-green-mobility-penalising-green-choices-a-citizens-experience-of-ghana-import-regime/",
       "summary": "In 2025, I decided to import a 2023 Toyota Highlander Hybrid with a 2.5-litre engine from the United States of America. The post Promoting green mobility, penalising green choices: A citizen’s experience of Ghana import regime appeared first on Ghana Business ",
@@ -405,122 +461,66 @@
       "category": "Business news"
     },
     {
-      "title": "Credit union disburses GH¢2.28m in loans to members in 2025",
-      "url": "https://www.ghanabusinessnews.com/2026/12/20/credit-union-disburses-gh%c2%a22-28m-in-loans-to-members-in-2025/",
-      "summary": "The GNCCI Co-operative Credit Union Limited disbursed GH¢2.28 million in loans to its members in 2025, representing a significant increase over the GH¢1.34 million recorded in 2024. The post Credit union disburses GH¢2.28m in loans to members in 2025 appeared ",
-      "publishedAt": "2026-12-20T14:10:16+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "President Mahama tasks new NDC executives to address foot soldiers’ concerns",
-      "url": "https://www.ghanabusinessnews.com/2026/12/20/president-mahama-tasks-new-ndc-executives-to-address-foot-soldiers-concerns/",
-      "summary": "President John Dramani Mahama has tasked the newly elected National Democratic Congress (NDC) executives to work closely with the government to address the welfare and other concerns of party foot soldiers. The post President Mahama tasks new NDC executives to",
-      "publishedAt": "2026-12-20T14:06:00+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Akomea urges NPP, NDC collaboration to curb vote buying",
-      "url": "https://www.ghanabusinessnews.com/2026/12/20/akomea-urges-npp-ndc-collaboration-to-curb-vote-buying/",
-      "summary": "Nana Akomea, Third Vice Chairman of the New Patriotic Party (NPP), has urged collaboration with the National Democratic Congress (NDC) to curb vote buying in internal elections. The post Akomea urges NPP, NDC collaboration to curb vote buying appeared first on",
-      "publishedAt": "2026-12-20T14:02:26+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Ghana Tourism Authority considers animal welfare policy",
-      "url": "https://www.ghanabusinessnews.com/2026/12/20/ghana-tourism-authority-considers-animal-welfare-policy/",
-      "summary": "The Ghana Tourism Authority (GTA) is considering an animal welfare policy to regulate tourism facilities and enterprises that keep animals or use animal products, as part of efforts to promote sustainable tourism. The post Ghana Tourism Authority considers ani",
-      "publishedAt": "2026-12-20T13:58:31+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Nii Lante Vanderpuye elected new NDC National Chairman",
-      "url": "https://www.ghanabusinessnews.com/2026/12/20/nii-lante-vanderpuye-elected-new-ndc-national-chairman/",
-      "summary": "Mr Edwin Nii Lante Vanderpuye has been elected Chairman of the National Democratic Congress (NDC), polling 5,518 votes to secure the party’s top executive position. The post Nii Lante Vanderpuye elected new NDC National Chairman appeared first on Ghana Busines",
-      "publishedAt": "2026-12-20T13:53:24+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Black Challenge wins top honours at 51st SWAG Awards",
-      "url": "https://www.ghanabusinessnews.com/2026/12/20/black-challenge-wins-top-honours-at-51st-swag-awards/",
-      "summary": "Ghana’s national amputee football team, the Black Challenge, emerged as one of the biggest winners at the 51st Sports Writers Association of Ghana (SWAG) Awards, as Mr Julius Debrah, Chief of Staff, called for equal opportunities and sustained investment in sp",
-      "publishedAt": "2026-12-20T13:34:21+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "NDC approves nine constitutional amendments",
-      "url": "https://www.ghanabusinessnews.com/2026/12/20/ndc-approves-nine-constitutional-amendments/",
-      "summary": "The National Delegates Congress of the National Democratic Congress (NDC) on Saturday approved nine constitutional amendments, including the creation of additional deputy youth and women organiser positions at the constituency level. The post NDC approves nine",
-      "publishedAt": "2026-12-20T13:28:55+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "ARB Apex Bank projects stronger community banks, resilient microfinance sector in 2027",
-      "url": "https://www.myjoyonline.com/arb-apex-bank-projects-stronger-community-banks-resilient-microfinance-sector-in-2027/",
-      "summary": "The Acting Managing Director of ARB Apex Bank, Curtis William Brantuo, says ongoing reforms in the microfinance sector will position community banks and other financial institutions to become stronger, more resilient and better equipped to serve customers acro",
-      "publishedAt": "2026-12-20T12:23:28+00:00",
+      "title": "Ghana’s cocoa board pledges more support as seedling supply hits 55m",
+      "url": "https://www.myjoyonline.com/ghanas-cocoa-board-pledges-more-support-as-seedling-supply-hits-55m/",
+      "summary": "The Ghana Cocoa Board (Cocobod) has promised to expand its support for farmers across the entire value chain, announcing it has distributed 55 million free cocoa seedlings this season. Speaking at a meeting with the 2025 and 2026 National Best Cocoa Farmers, C",
+      "publishedAt": "2026-12-21T19:20:58+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Ghana Property Expo @10: Diaspora urged to prioritise due diligence in property investments",
-      "url": "https://www.myjoyonline.com/ghana-property-expo-10-diaspora-urged-to-prioritise-due-diligence-in-property-investments/",
-      "summary": "The co-founders of the Ghana Property & Lifestyle Expo (GPLE), Anna Agyekum and Victoria Agyekum, have urged members of the Ghanaian diaspora to prioritise due diligence and seek professional advice before committing to property investments in Ghana. They caut",
-      "publishedAt": "2026-12-20T12:19:57+00:00",
+      "title": "Mahama cuts sod for second phase of Azumah mine development, announces jobs and community benefits",
+      "url": "https://www.myjoyonline.com/mahama-cuts-sod-for-second-phase-of-azumah-mine-development-announces-jobs-and-community-benefits/",
+      "summary": "President John Dramani Mahama has cut the sod for the second phase of the Azumah mine development, highlighting plans for job creation, skills training and community benefits as Ghana seeks to expand indigenous participation in large-scale mining. Speaking at ",
+      "publishedAt": "2026-12-21T18:51:42+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Brightness International opens AfriMall in Afienya, announces over 30,000 jobs",
-      "url": "https://www.myjoyonline.com/brightness-international-opens-afrimall-in-afienya-announces-over-30000-jobs/",
-      "summary": "China’s Greenhouse Group, now rebranded as Brightness International Group (BIG), has officially opened its Grand African Trade Center AfriMall at Afienya in the Greater Accra Region, introducing a major retail and commercial destination aimed at bringing a wid",
-      "publishedAt": "2026-12-20T10:29:17+00:00",
+      "title": "ORC to intensify business insolvency education, compliance drive in 2027",
+      "url": "https://www.myjoyonline.com/orc-to-intensify-business-insolvency-education-compliance-drive-in-2027/",
+      "summary": "The Office of the Registrar of Companies (ORC) says it will intensify public education on Ghana’s business insolvency regime in 2027 as part of efforts to strengthen corporate governance, improve business compliance and bring the country’s registration system ",
+      "publishedAt": "2026-12-21T18:36:06+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Trade Minister urges Ghanaians to patronise Made-in-Ghana products at AfriMall opening",
-      "url": "https://www.myjoyonline.com/trade-minister-urges-ghanaians-to-patronise-made-in-ghana-products-at-afrimall-opening/",
-      "summary": "The Minister of Trade, Agribusiness and Industry, Elizabeth Ofosu-Adjare, has called for increased patronage of Made-in-Ghana products and stronger partnerships between local manufacturers and international investors to accelerate industrialisation, create job",
-      "publishedAt": "2026-12-20T10:26:57+00:00",
+      "title": "Virtual Security Africa indicates it navigated business uncertainties to sustain operations in 2026",
+      "url": "https://www.myjoyonline.com/virtual-security-africa-indicates-it-navigated-business-uncertainties-to-sustain-operations-in-2026/",
+      "summary": "Cybersecurity Company, Virtual Security Africa, says it has remained resilient and sustained its operations despite business uncertainties that characterised 2026. The company says it is optimistic about the year ahead, with plans to strengthen its corporate s",
+      "publishedAt": "2026-12-21T18:29:11+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Ghana Free Zones Authority CEO hails Bright International Group for boosting industrialisation",
-      "url": "https://www.myjoyonline.com/ghana-free-zones-authority-ceo-hails-bright-international-group-for-boosting-industrialisation/",
-      "summary": "The Chief Executive Officer of the Ghana Free Zones Authority (GFZA), Dr Mary Mawusi, has commended Bright International Ghana Group for its contribution to Ghana’s industrialisation drive, investment promotion and the strengthening of economic relations betwe",
-      "publishedAt": "2026-12-20T08:45:00+00:00",
+      "title": "How cashew value addition can power jobs, businesses and national growth",
+      "url": "https://www.myjoyonline.com/how-cashew-value-addition-can-power-jobs-businesses-and-national-growth/",
+      "summary": "An Editorial by the Association of Cashew Processors Ghana (ACPG) Ghana’s cashew industry should be judged not only by the volume of nuts harvested or the revenue earned from exports, but by the economic opportunities the country creates from the crop. The rea",
+      "publishedAt": "2026-12-21T16:18:20+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "MobileMoney Fintech Limited’s Afua Asafo-Adjei named CEO’s Most Valuable Employee for 2026",
-      "url": "https://www.myjoyonline.com/mobilemoney-fintech-limiteds-afua-asafo-adjei-named-ceos-most-valuable-employee-for-2026/",
-      "summary": "Afua Asafo-Adjei, Manager, Communications and Stakeholder Management at MobileMoney Fintech Limited (MMFL), has been named the company's 2026 CEO Most Valuable Employee.",
-      "publishedAt": "2026-12-20T07:24:33+00:00",
+      "title": "COCOBOD raises free cocoa seedling distribution to 55 million",
+      "url": "https://www.myjoyonline.com/cocobod-raises-free-cocoa-seedling-distribution-to-55-million/",
+      "summary": "The Ghana Cocoa Board (COCOBOD) has increased its free cocoa seedling distribution from 46 million in 2025 to 55 million this season as part of efforts to expand the country’s cocoa production base.",
+      "publishedAt": "2026-12-21T14:50:32+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Parliament passes Bill to allow Registrar of Companies to use internally generated funds for staff expenses",
-      "url": "https://www.myjoyonline.com/parliament-passes-bill-to-allow-registrar-of-companies-to-use-internally-generated-funds-for-staff-expenses/",
-      "summary": "Parliament has passed the Companies (Amendment) Bill, 2026, to allow the Office of the Registrar of Companies (ORC) to use its internally generated funds to finance salaries, statutory benefits and other mandatory employment-related expenses. The amendment see",
-      "publishedAt": "2026-12-20T07:23:58+00:00",
+      "title": "BoG outlines five key priorities to shape Ghana’s financial and economic agenda in 2027",
+      "url": "https://www.myjoyonline.com/bog-outlines-five-key-priorities-to-shape-ghanas-financial-and-economic-agenda-in-2027/",
+      "summary": "The Bank of Ghana (BoG) has outlined five strategic priorities for 2027, with plans to sustain macroeconomic stability, strengthen financial sector supervision and tighten regulation of digital financial services.",
+      "publishedAt": "2026-12-21T13:53:02+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Ghana’s sovereign risk spreads relatively stable",
-      "url": "https://www.myjoyonline.com/ghanas-sovereign-risk-spreads-relatively-stable/",
-      "summary": "Ghana’s sovereign risk spreads have been relatively stable since the last Monetary Policy Committee (MPC) meeting. This is compared favourably with peer economies in the sub-Saharan Africa region. According to the Bank of Ghana, this reflects generally improve",
-      "publishedAt": "2026-12-18T23:53:20+00:00",
+      "title": "NCA@30: Kwasi Twum, Multimedia Group honoured for pioneering private commercial radio in Ghana",
+      "url": "https://www.myjoyonline.com/nca30-kwasi-twum-multimedia-group-honoured-for-pioneering-private-commercial-radio-in-ghana/",
+      "summary": "The National Communications Authority (NCA) has honoured media entrepreneur Kwasi Twum and Multimedia Group Limited for their pioneering contributions to Ghana’s broadcasting industry. The recognition was presented at the NCA’s 30th Anniversary Gala Dinner and",
+      "publishedAt": "2026-12-21T13:35:28+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -669,7 +669,7 @@
       "category": "Public macro fallback"
     },
     {
-      "title": "Even if Anti-LGBTQ+ Bill is ‘stupid’, it must be obeyed – NDC Communications Team member",
+      "title": "Amanda Clinton backs dual citizenship Bill but demands stronger safeguards",
       "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
       "summary": "",
       "publishedAt": null,
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,7 +730,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,7 +739,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-20T15:59:30.627054+00:00"
+      "fetchedAt": "2026-12-21T20:06:41.453516+00:00"
     }
   ]
 }
