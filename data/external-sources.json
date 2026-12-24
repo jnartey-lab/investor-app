@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:46:26.453774+00:00",
-  "generatedAtGhana": "2026-12-23T17:46:26.453774+00:00",
+  "generatedAt": "2026-12-24T17:35:11.543897+00:00",
+  "generatedAtGhana": "2026-12-24T17:35:11.543897+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
@@ -19,14 +19,14 @@
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 11.95,
+      "usdGhsMid": 11.93,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "22 Dec 2026",
-      "usdGhsBuying": 11.944,
-      "usdGhsSelling": 11.956
+      "asOf": "24 Dec 2026",
+      "usdGhsBuying": 11.924,
+      "usdGhsSelling": 11.936
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -101,7 +101,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.9500 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.9300 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -269,7 +269,7 @@
       "category": "Investment research"
     },
     {
-      "title": "Geopolitical Disruption to Global Credit Eases Under 2027 Base Case",
+      "title": "High Mortgage Rates to Dampen Global Housing Markets",
       "url": "https://www.fitchratings.com/",
       "summary": "",
       "publishedAt": null,
@@ -397,6 +397,46 @@
       "category": "Sovereign credit research"
     },
     {
+      "title": "Adu-Boahene and wife granted GH¢28.4m bail in GWCL contract case",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/adu-boahene-and-wife-granted-gh%c2%a228-4m-bail-in-gwcl-contract-case/",
+      "summary": "Kwabena Adu-Boahene, former National Signals Bureau (NSB) Director-General, and his wife, Angela Adjei-Boateng, have been granted bail over an alleged GH¢28.4 million fraud involving a Ghana Water Company Limited (GWCL) contract. The post Adu-Boahene and wife ",
+      "publishedAt": "2026-12-24T08:27:47+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "The ILGS accountability crisis",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/the-ilgs-accountability-crisis/",
+      "summary": "The Governing Council had initiated an investigation, received findings establishing a prima facie case and interdicted two senior officials to facilitate further investigations. The post The ILGS accountability crisis appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-24T08:23:47+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "UESD to introduce five new postgraduate programmes in 2027",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/uesd-to-introduce-five-new-postgraduate-programmes-in-2027/",
+      "summary": "The University of Environment and Sustainable Development (UESD), Somanya, will be expanding its postgraduate academic courses, with five new programmes expected to be introduced in 2027. The post UESD to introduce five new postgraduate programmes in 2027 appe",
+      "publishedAt": "2026-12-24T08:00:45+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Court grants accused GH¢15m bail in alleged GWCL contract fraud case",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/court-grants-accused-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
+      "summary": "Richard Appiah Otoo, an accused person in an alleged GH¢2.525 million Ghana Water Company contract fraud case, has been granted GH¢15 million bail. The post Court grants accused GH¢15m bail in alleged GWCL contract fraud case appeared first on Ghana Business N",
+      "publishedAt": "2026-12-24T07:50:59+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "German Foreign Minister doubts holiday truce will lead to Russia-Ukraine peace talks",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/german-foreign-minister-doubts-holiday-truce-will-lead-to-russia-ukraine-peace-talks/",
+      "summary": "German Foreign Minister Johann Wadephul does not expect peace talks between Russia and Ukraine to begin any time soon, despite an agreement on a temporary ceasefire over the holiday period. The post German Foreign Minister doubts holiday truce will lead to Rus",
+      "publishedAt": "2026-12-24T07:40:46+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
       "title": "The clergy and politics in Ghana",
       "url": "https://www.ghanabusinessnews.com/2026/12/23/the-clergy-and-politics-in-ghana/",
       "summary": "In about 24 months, Ghanaians will be heading to the polls to elect a new government to oversee the affairs of the country from 2029 to 2032. The post The clergy and politics in Ghana appeared first on Ghana Business News .",
@@ -421,106 +461,66 @@
       "category": "Business news"
     },
     {
-      "title": "Forestry Commission targets stronger forest protection, restoration in 2027",
-      "url": "https://www.ghanabusinessnews.com/2026/12/23/forestry-commission-targets-stronger-forest-protection-restoration-in-2027/",
-      "summary": "The Forestry Commission has outlined measures to strengthen forest protection, accelerate landscape restoration, and improve sustainable management of Ghana's forest and wildlife resources in 2027. The post Forestry Commission targets stronger forest protectio",
-      "publishedAt": "2026-12-23T07:09:55+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Syrian mother and daughter stuck in Munich Airport transit area for weeks",
-      "url": "https://www.ghanabusinessnews.com/2026/12/23/syrian-mother-and-daughter-stuck-in-munich-airport-transit-area-for-weeks/",
-      "summary": "A mother and her 4-year-old daughter from Syria have been stuck in the transit area of Munich Airport for weeks. The post Syrian mother and daughter stuck in Munich Airport transit area for weeks appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-23T07:04:36+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "The 19 hours that changed the NDC",
-      "url": "https://www.ghanabusinessnews.com/2026/12/23/the-19-hours-that-changed-the-ndc/",
-      "summary": "A founding General Secretary was mourned, General Mosquito surrendered the reins after 21 years, Mahama challenged his appointees, and Edwin Nii Lante Vanderpuye emerged to lead a new chapter of the NDC. The post The 19 hours that changed the NDC appeared firs",
-      "publishedAt": "2026-12-23T06:56:23+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Inusah Fuseini’s post-congress allegations: Where is the evidence, and why now?",
-      "url": "https://www.ghanabusinessnews.com/2026/12/22/inusah-fuseinis-post-congress-allegations-where-is-the-evidence-and-why-now/",
-      "summary": "There is something deeply unsettling about the allegations reportedly made by former Tamale Central MP and former Minister, Inusah Fuseini, following the NDC's 11th National Delegates Congress. The post Inusah Fuseini’s post-congress allegations: Where is the ",
-      "publishedAt": "2026-12-22T12:18:04+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Ghanaian-owned banks record 92.2% growth in secured lending",
-      "url": "https://www.ghanabusinessnews.com/2026/12/22/ghanaian-owned-banks-record-92-2-growth-in-secured-lending/",
-      "summary": "Secured lending by Ghanaian-owned banks increased by 92.2 per cent to GH¢9.4 billion in the third quarter of 2026. The post Ghanaian-owned banks record 92.2% growth in secured lending appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-22T12:14:03+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "GIHOC targets return to profitability in 2027",
-      "url": "https://www.myjoyonline.com/gihoc-targets-return-to-profitability-in-2027/",
-      "summary": "GIHOC Distilleries Company Limited is targeting a return to profitability in 2027 as management steps up efforts to revive the state-owned beverage manufacturer. Chief Executive Officer, Jones Borteye Applerh, said the company would focus on strengthening prod",
-      "publishedAt": "2026-12-23T16:28:26+00:00",
+      "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
+      "url": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
+      "summary": "KGL Technology Ltd has disputed claims that it has reached a new agreement with the National Lottery Authority (NLA), insisting that negotiations between the two parties are still ongoing and that no fresh contract has been signed. In a statement issued by its",
+      "publishedAt": "2026-12-24T16:01:56+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "GLICO Health reaffirms commitment to childhood cancer care with third consecutive GH¢100,000 donation",
-      "url": "https://www.myjoyonline.com/glico-health-reaffirms-commitment-to-childhood-cancer-care-with-third-consecutive-gh%c2%a2100000-donation/",
-      "summary": "For the third consecutive year, GLICO Health Insurance Ltd. has reaffirmed its commitment to supporting children battling cancer with a donation of GH¢100,000 to Lifeline for Childhood Cancer Ghana, an initiative supporting the Paediatric Oncology Unit of the ",
-      "publishedAt": "2026-12-23T15:07:40+00:00",
+      "title": "CSA, ORC resolve dispute over cybersecurity service licensing",
+      "url": "https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/",
+      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity services. The two institutions say the resolution follows constructive",
+      "publishedAt": "2026-12-24T15:55:40+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Michael Bozumbil: An entrepreneurial journey defined by vision, resilience and impact",
-      "url": "https://www.myjoyonline.com/michael-bozumbil-an-entrepreneurial-journey-defined-by-vision-resilience-and-impact/",
-      "summary": "From a modest business idea in 2006 to leading one of Ghana’s recognized indigenous energy companies, Mr. Michael Bozumbil, Chief Executive Officer of PETROSOL Platinum Energy PLC, represents an inspiring story of vision, determination, resilience and purposef",
-      "publishedAt": "2026-12-23T13:58:20+00:00",
+      "title": "Zenith Bank Ghana brings festive cheer to Zenith Heights, lights up Accra",
+      "url": "https://www.myjoyonline.com/zenith-bank-ghana-brings-festive-cheer-to-zenith-heights-lights-up-accra/",
+      "summary": "Zenith Bank Ghana has officially ushered in the Christmas season with the illumination of its head office, Zenith Heights, following an earlier festive light-up initiative undertaken in partnership with the Ghana Airports Company Limited (GACL) to transform ke",
+      "publishedAt": "2026-12-24T13:12:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "CIB Ghana inducts 256 new chartered bankers and graduates",
-      "url": "https://www.myjoyonline.com/cib-ghana-inducts-256-new-chartered-bankers-and-graduates/",
-      "summary": "Chartered Institute of Bankers, Ghana (CIB Ghana) has inducted 256 new chartered bankers and graduated nine others at its 18th Induction and Graduation Ceremony, bringing to 1,569 the number of chartered bankers produced by the Institute over the past seven ye",
-      "publishedAt": "2026-12-23T13:08:29+00:00",
+      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
+      "url": "https://www.myjoyonline.com/metas-16-8-billion-settlement-spurs-scramble-to-ensure-money-helps-teens/",
+      "summary": "Iowa will receive at least $126.4 million from a sweeping $16.8 billion multistate settlement resolving claims that Meta Platforms' social media apps ‌contributed to a teen mental-health crisis.",
+      "publishedAt": "2026-12-24T04:33:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Leicester alumni urged to leverage expertise for Ghana’s development",
-      "url": "https://www.myjoyonline.com/leicester-alumni-urged-to-leverage-expertise-for-ghanas-development/",
-      "summary": "Members of the University of Leicester Alumni Association, Ghana Chapter, have been urged to harness their professional expertise, leadership influence and collective resources to promote ethical governance, create opportunities and advance Ghana’s development",
-      "publishedAt": "2026-12-23T12:54:17+00:00",
+      "title": "German minister urges TikTok to enter European ownership talks",
+      "url": "https://www.myjoyonline.com/german-minister-urges-tiktok-to-enter-european-ownership-talks/",
+      "summary": "German media minister Wolfram Weimer has given TikTok until the first quarter of 2027 to signal whether it is willing to discuss handing majority control of its European business to European investors, warning of political ​consequences if the group refuses.",
+      "publishedAt": "2026-12-24T04:24:00+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "GPHA unions urge Acting Director-General to address delayed promotions, staff welfare",
-      "url": "https://www.myjoyonline.com/gpha-unions-urge-acting-director-general-to-address-delayed-promotions-staff-welfare/",
-      "summary": "The four local unions of the Ghana Ports and Harbours Authority (GPHA) have called on Acting Director-General Tebon Zuma to prioritise delayed staff promotions, upgrading, inadequate operational equipment and workers’ welfare. The unions also pledged their sup",
-      "publishedAt": "2026-12-23T09:39:01+00:00",
+      "title": "JP Clarifies: No drifting, racing or stunts were authorised at Adjiringanor Station",
+      "url": "https://www.myjoyonline.com/jp-clarifies-no-drifting-racing-or-stunts-were-authorised-at-adjiringanor-station/",
+      "summary": "JP Trustees Ltd has explained the circumstances surrounding the reckless driving incident at its Adjiringanor service station, insisting that no vehicle displays, drifting, racing or stunts were authorised at the facility. The company says its Station Manager ",
+      "publishedAt": "2026-12-23T20:19:02+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Electroland assures customers of more options in 2027",
-      "url": "https://www.myjoyonline.com/electroland-assures-customers-of-more-options-in-2027/",
-      "summary": "Electroland Ghana Limited (EGL) is thanking its customers for their continued patronage and confidence in its brands throughout 2026, as the company looks ahead to another year of serving consumers across the country. The company, which distributes major elect",
-      "publishedAt": "2026-12-23T05:31:07+00:00",
+      "title": "45 women agripreneurs strengthen capacity under WIPO intellectual property programme in Accra",
+      "url": "https://www.myjoyonline.com/45-women-agripreneurs-strengthen-capacity-under-wipo-intellectual-property-programme-in-accra/",
+      "summary": "Forty-five women who run agribusinesses across Ghana were presented with certificates in Accra on Friday, 27 November 2026, at the close of the Women Agripreneurs Capacity Enhancement and Mentorship Scheme (WACEMS), a six-month intellectual property (IP) progr",
+      "publishedAt": "2026-12-23T19:54:30+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "NCA plans crackdown on abuse of emergency number 112",
-      "url": "https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/",
-      "summary": "The National Communications Authority (NCA) is considering criminal action against persistent prank callers who abuse Ghana’s emergency number 112.",
-      "publishedAt": "2026-12-22T19:31:57+00:00",
+      "title": "Greater Accra region records largest share of total secured credit of GH¢31.8bn – BoG",
+      "url": "https://www.myjoyonline.com/greater-accra-region-records-largest-share-of-total-secured-credit-of-gh%c2%a231-8bn-bog/",
+      "summary": "The Greater Accra region recorded the largest share of total secured credit, accounting for GH¢31.8 billion, representing 84.3%, according to the 3rd Quarter Collateral Registry report by the Bank of Ghana (BoG). The Ashanti Region received GH¢2.5 billion, rep",
+      "publishedAt": "2026-12-23T19:29:03+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -661,7 +661,7 @@
       "category": "Public macro fallback"
     },
     {
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
       "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
       "summary": "",
       "publishedAt": null,
@@ -669,7 +669,7 @@
       "category": "Public macro fallback"
     },
     {
-      "title": "Prof. Opoku-Agyemang eyes improved property rate collection to strengthen local governance",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
       "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
       "summary": "",
       "publishedAt": null,
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,7 +730,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,7 +739,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-23T17:46:26.453774+00:00"
+      "fetchedAt": "2026-12-24T17:35:11.543897+00:00"
     }
   ]
 }
