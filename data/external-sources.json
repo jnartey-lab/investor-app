@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T17:31:08.479691+00:00",
-  "generatedAtGhana": "2026-12-25T17:31:08.479691+00:00",
+  "generatedAt": "2026-12-26T16:47:33.255439+00:00",
+  "generatedAtGhana": "2026-12-26T16:47:33.255439+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
@@ -229,6 +229,70 @@
       "category": "Official macro"
     },
     {
+      "title": "Research & Insights",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Our Research Coverage",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Equity Research",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Fixed Income Analysis",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Economic Research",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Sector Analysis",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Research Publications",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
+      "title": "Daily Market Summary",
+      "url": "https://www.sasghana.com/brokerage/research",
+      "summary": "",
+      "publishedAt": null,
+      "source": "SAS Finance Group Research",
+      "category": "Investment research"
+    },
+    {
       "title": "daily equity market report",
       "url": "https://www.sicbrokerage.com/15/5/daily-equity-market-report",
       "summary": "",
@@ -397,6 +461,38 @@
       "category": "Sovereign credit research"
     },
     {
+      "title": "Commercial motor rider remanded over robbery",
+      "url": "https://www.ghanabusinessnews.com/2026/12/26/commercial-motor-rider-remanded-over-robbery/",
+      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider for allegedly robbing a mechanic of his bag containing iPhone11 mobile phone and cash of GH¢2,500. The post Commercial motor rider remanded over robbery appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-26T10:51:23+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "CSA, Registrar of Companies resolve regulatory issues over cybersecurity licencing",
+      "url": "https://www.ghanabusinessnews.com/2026/12/26/csa-registrar-of-companies-resolve-regulatory-issues-over-cybersecurity-licencing/",
+      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licencing requirements for cybersecurity service providers following discussions over fees and administrative procedures. The post ",
+      "publishedAt": "2026-12-26T10:46:51+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "From Washington to Accra: Currency errors, accountability and Heritage cedi",
+      "url": "https://www.ghanabusinessnews.com/2026/12/26/from-washington-to-accra-currency-errors-accountability-and-heritage-cedi/",
+      "summary": "Ghana must hold the Bank of Ghana accountable for mistakes on its new banknotes without allowing operational failures to overshadow the country's broader monetary progress. The post From Washington to Accra: Currency errors, accountability and Heritage cedi ap",
+      "publishedAt": "2026-12-26T10:38:13+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "German Catholics accuse Berlin of not doing enough for Gaza",
+      "url": "https://www.ghanabusinessnews.com/2026/12/26/german-catholics-accuse-berlin-of-not-doing-enough-for-gaza/",
+      "summary": "The German government is not doing enough to help ease the humanitarian situation in Gaza, an organization representing German Catholics has said. The post German Catholics accuse Berlin of not doing enough for Gaza appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-26T10:28:52+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
       "title": "The bullet that missed me, and the priest who found me",
       "url": "https://www.ghanabusinessnews.com/2026/12/25/the-bullet-that-missed-me-and-the-priest-who-found-me/",
       "summary": "Before Rev. Fr. Augustine Twum Obour asked me to write, he asked me to move. The first instruction may have saved my life. The second changed its direction. The post The bullet that missed me, and the priest who found me appeared first on Ghana Business News .",
@@ -429,35 +525,35 @@
       "category": "Business news"
     },
     {
-      "title": "Adu-Boahene and wife granted GH¢28.4m bail in GWCL contract case",
-      "url": "https://www.ghanabusinessnews.com/2026/12/24/adu-boahene-and-wife-granted-gh%c2%a228-4m-bail-in-gwcl-contract-case/",
-      "summary": "Kwabena Adu-Boahene, former National Signals Bureau (NSB) Director-General, and his wife, Angela Adjei-Boateng, have been granted bail over an alleged GH¢28.4 million fraud involving a Ghana Water Company Limited (GWCL) contract. The post Adu-Boahene and wife ",
-      "publishedAt": "2026-12-24T08:27:47+00:00",
-      "source": "Ghana Business News",
+      "title": "‘People buy imported Banku Ta from China Mall’ – TUC raises concern over imports",
+      "url": "https://www.myjoyonline.com/people-buy-imported-banku-ta-from-china-mall-tuc-raises-concern-over-imports/",
+      "summary": "The Trades Union Congress (TUC) has raised alarm over Ghana’s growing appetite for imported goods, warning that the appreciation of the cedi and the proliferation of China Malls are hurting domestic traders and local producers.",
+      "publishedAt": "2026-12-26T09:27:39+00:00",
+      "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "The ILGS accountability crisis",
-      "url": "https://www.ghanabusinessnews.com/2026/12/24/the-ilgs-accountability-crisis/",
-      "summary": "The Governing Council had initiated an investigation, received findings establishing a prima facie case and interdicted two senior officials to facilitate further investigations. The post The ILGS accountability crisis appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-24T08:23:47+00:00",
-      "source": "Ghana Business News",
+      "title": "Economic recovery not improving lives of ordinary Ghanaians – TUC",
+      "url": "https://www.myjoyonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/",
+      "summary": "The Trades Union Congress (TUC) has expressed deep concern over Ghana’s economic recovery, warning that the impressive macroeconomic indicators are yet to translate into improved living conditions for workers and ordinary Ghanaians.",
+      "publishedAt": "2026-12-26T07:37:00+00:00",
+      "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "UESD to introduce five new postgraduate programmes in 2027",
-      "url": "https://www.ghanabusinessnews.com/2026/12/24/uesd-to-introduce-five-new-postgraduate-programmes-in-2027/",
-      "summary": "The University of Environment and Sustainable Development (UESD), Somanya, will be expanding its postgraduate academic courses, with five new programmes expected to be introduced in 2027. The post UESD to introduce five new postgraduate programmes in 2027 appe",
-      "publishedAt": "2026-12-24T08:00:45+00:00",
-      "source": "Ghana Business News",
+      "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
+      "url": "https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/",
+      "summary": "The Bank of Ghana (BoG) has authorised 20 financial institutions to operate on Ghana’s interbank foreign exchange market in 2027, warning that firms that breach regulatory requirements risk losing their approval.",
+      "publishedAt": "2026-12-26T05:56:00+00:00",
+      "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
-      "title": "Court grants accused GH¢15m bail in alleged GWCL contract fraud case",
-      "url": "https://www.ghanabusinessnews.com/2026/12/24/court-grants-accused-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
-      "summary": "Richard Appiah Otoo, an accused person in an alleged GH¢2.525 million Ghana Water Company contract fraud case, has been granted GH¢15 million bail. The post Court grants accused GH¢15m bail in alleged GWCL contract fraud case appeared first on Ghana Business N",
-      "publishedAt": "2026-12-24T07:50:59+00:00",
-      "source": "Ghana Business News",
+      "title": "COPEC urges gov’t to modernise TOR, backs refinery’s long-term recovery",
+      "url": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/",
+      "summary": "The Chamber of Petroleum Consumers (COPEC) has called on the government to prioritise the modernisation of the Tema Oil Refinery (TOR) as the facility resumes refining operations.",
+      "publishedAt": "2026-12-25T20:17:17+00:00",
+      "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
@@ -489,38 +585,6 @@
       "url": "https://www.myjoyonline.com/indian-tax-agency-summonses-samsungs-southwest-asia-ceo-and-others-sources-say/",
       "summary": "Indian authorities have summoned senior Samsung executives, including Southwest Asia CEO J.B. Park, ‌as part of their investigation into alleged tax evasion by the company over parts for high-end TVs, three people familiar with the matter said.",
       "publishedAt": "2026-12-25T02:59:00+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.myjoyonline.com/sale-of-meta-smart-glasses-banned-in-netherlands/",
-      "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
-      "publishedAt": "2026-12-24T23:06:00+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "MobileMoney Fintech urges agents to expand services to boost business growth",
-      "url": "https://www.myjoyonline.com/mobilemoney-fintech-urges-agents-to-expand-services-to-boost-business-growth/",
-      "summary": "MobileMoney Fintech Ltd is urging its agents and merchants to move beyond traditional cash-in, cash-out and money transfer services to offering savings, insurance and investment products to grow their businesses. The company says expanding the range of financi",
-      "publishedAt": "2026-12-24T17:39:04+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing",
-      "url": "https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/",
-      "summary": "KGL Technology Ltd has disputed claims that it has reached a new agreement with the National Lottery Authority (NLA), insisting that negotiations between the two parties are still ongoing and that no fresh contract has been signed. In a statement issued by its",
-      "publishedAt": "2026-12-24T16:01:56+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "CSA, ORC resolve dispute over cybersecurity service licensing",
-      "url": "https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/",
-      "summary": "The Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved regulatory issues concerning licensing requirements for companies providing cybersecurity services. The two institutions say the resolution follows constructive",
-      "publishedAt": "2026-12-24T15:55:40+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -611,70 +675,6 @@
       "publishedAt": null,
       "source": "MyJoyOnline GSE Search",
       "category": "Public market fallback"
-    },
-    {
-      "title": "GSE-Composite Index makes gains",
-      "url": "https://www.myjoyonline.com/?s=GSE+Composite+Index",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline GSE Search",
-      "category": "Public market fallback"
-    },
-    {
-      "title": "Search results for Ghana policy rate",
-      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline Policy Rate Search",
-      "category": "Public macro fallback"
-    },
-    {
-      "title": "Bank of Ghana policy rate now 15%",
-      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline Policy Rate Search",
-      "category": "Public macro fallback"
-    },
-    {
-      "title": "Mahama’s industrial policy that generates employment: Ghana’s bet to multiply jobs in cashew nut supply chain",
-      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline Policy Rate Search",
-      "category": "Public macro fallback"
-    },
-    {
-      "title": "Agriculture as a strategic pillar in Ghana’s New Economy policy: Prospects, challenges and implications for educational planning",
-      "url": "https://www.myjoyonline.com/?s=Ghana+policy+rate",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline Policy Rate Search",
-      "category": "Public macro fallback"
-    },
-    {
-      "title": "Search results for 91-day treasury bill rate",
-      "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline Treasury Bill Search",
-      "category": "Public macro fallback"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline Treasury Bill Search",
-      "category": "Public macro fallback"
-    },
-    {
-      "title": "Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens",
-      "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
-      "summary": "",
-      "publishedAt": null,
-      "source": "MyJoyOnline Treasury Bill Search",
-      "category": "Public macro fallback"
     }
   ],
   "sources": [
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,16 +730,16 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "SAS Finance Group Research",
       "url": "https://www.sasghana.com/brokerage/research",
       "category": "Investment research",
       "kind": "html",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "ok": true,
+      "error": null,
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-25T17:31:08.479691+00:00"
+      "fetchedAt": "2026-12-26T16:47:33.255439+00:00"
     }
   ]
 }
