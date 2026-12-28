@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T17:17:19.360707+00:00",
-  "generatedAtGhana": "2026-12-27T17:17:19.360707+00:00",
+  "generatedAt": "2026-12-28T21:24:15.809810+00:00",
+  "generatedAtGhana": "2026-12-28T21:24:15.809810+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
@@ -269,7 +269,7 @@
       "category": "Investment research"
     },
     {
-      "title": "High Mortgage Rates to Dampen Global Housing Markets",
+      "title": "APAC Corporates, Infrastructure & Project Finance Outlook 2027",
       "url": "https://www.fitchratings.com/",
       "summary": "",
       "publishedAt": null,
@@ -285,7 +285,7 @@
       "category": "Credit ratings news"
     },
     {
-      "title": "GCC Exchanges Growing in Importance; Market Development Remains Uneven",
+      "title": "World Growth Revised Up on AI Boom but Monetary Tightening Gathers Pace",
       "url": "https://www.fitchratings.com/",
       "summary": "",
       "publishedAt": null,
@@ -397,67 +397,115 @@
       "category": "Sovereign credit research"
     },
     {
-      "title": "CSIR breaks ground for $13m solar-powered headquarters complex",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/csir-breaks-ground-for-13m-solar-powered-headquarters-complex/",
-      "summary": "The Council for Scientific and Industrial Research (CSIR) has begun construction of a $13 million solar-powered head office building complex in Accra. The post CSIR breaks ground for $13m solar-powered headquarters complex appeared first on Ghana Business News",
-      "publishedAt": "2026-12-27T09:00:05+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Mother and daughter stranded in Munich Airport transit area return to Syria",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/mother-and-daughter-stranded-in-munich-airport-transit-area-return-to-syria/",
-      "summary": "A Syrian mother and her 4-year-old daughter have been flown back to Syria after one and a half months in the transit area of Munich Airport, the German Interior Ministry confirmed on Saturday. The post Mother and daughter stranded in Munich Airport transit are",
-      "publishedAt": "2026-12-27T08:56:58+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "CSIR land losses escalate as Minister moves for Cabinet action",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/csir-land-losses-escalate-as-minister-moves-for-cabinet-action/",
-      "summary": "Thousands of acres of land belonging to the Council for Scientific and Industrial Research (CSIR) have been lost to encroachment, prompting a ministerial push to initiate Cabinet intervention to protect the remaining properties. The post CSIR land losses escal",
-      "publishedAt": "2026-12-27T08:50:10+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "ECG activates Katamanso substation to improve electricity supply",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/ecg-activates-katamanso-substation-to-improve-electricity-supply/",
-      "summary": "The Electricity Company of Ghana (ECG), Accra East Region, has commenced operations at a new substation at Katamanso to improve electricity supply and reduce frequent power interruptions in parts of the Greater Accra Region. The post ECG activates Katamanso su",
-      "publishedAt": "2026-12-27T08:38:24+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/",
-      "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the government’s 24-Hour Economy initiative. The post 24-Hour Economy: Ports create 1,400 jobs, D",
-      "publishedAt": "2026-12-27T08:32:33+00:00",
-      "source": "Ghana Business News",
-      "category": "Business news"
-    },
-    {
-      "title": "Decoupling alone will not solve port congestion – Borderless Alliance",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/decoupling-alone-will-not-solve-port-congestion-borderless-alliance/",
-      "summary": "Mr Ziad Hamoui, the Chairman of Borderless Alliance, has cautioned that separating shipping-line cargo release from customs clearance alone will not resolve congestion and delays at Ghana’s ports without addressing other inefficiencies across the logistics cha",
-      "publishedAt": "2026-12-27T08:28:00+00:00",
+      "title": "Heritage Towers: SSNIT misses occupancy targets as GH¢4m in rent arrears and unresolved rehabilitation raise fresh questions over pension investment",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/heritage-towers-ssnit-misses-occupancy-targets-as-gh%c2%a24m-in-rent-arrears-and-unresolved-rehabilitation-raise-fresh-questions-over-pension-investment/",
+      "summary": "A building can remain prestigious on the outside while its investment performance deteriorates on the inside. At Heritage Towers, one of SSNIT’s commercial property investments in Accra, newly disclosed records raise serious questions about occupancy, rental c",
+      "publishedAt": "2026-12-28T19:27:40+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
       "title": "Medical emergencies account for 80% of cases at GAR Hospital",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/medical-emergencies-account-for-80-of-cases-at-gar-hospital/",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/medical-emergencies-account-for-80-of-cases-at-gar-hospital/",
       "summary": "Medical emergencies, including fever, vomiting, high blood pressure and breathing difficulties, accounted for about 80 per cent of cases recorded at the Greater Accra Regional (GAR) Hospital during the Christmas festivities. The post Medical emergencies accoun",
-      "publishedAt": "2026-12-27T08:25:07+00:00",
+      "publishedAt": "2026-12-28T12:14:56+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Commercial motor rider remanded over robbery",
-      "url": "https://www.ghanabusinessnews.com/2026/12/26/commercial-motor-rider-remanded-over-robbery/",
-      "summary": "A Tarkwa Circuit Court has remanded a commercial motor rider for allegedly robbing a mechanic of his bag containing iPhone11 mobile phone and cash of GH¢2,500. The post Commercial motor rider remanded over robbery appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-26T10:51:23+00:00",
+      "title": "ILGS construction saga: Millions paid, projects stalled, and procurement questions",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/ilgs-construction-saga-millions-paid-projects-stalled-and-procurement-questions/",
+      "summary": "The unfolding controversy surrounding the Institute of Local Government Studies (ILGS) is taking another troubling turn, with fresh concerns emerging over the management of several major construction projects awarded in 2022 and 2023. The post ILGS constructio",
+      "publishedAt": "2026-12-28T12:05:55+00:00",
       "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Treasury Bill interest rates range between 4.83% and 9.98%",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/treasury-bill-interest-rates-range-between-4-83-and-9-98/",
+      "summary": "Interest rates on Ghana’s Treasury bills ranged between 4.83 per cent and 9.98 per cent in the latest government securities auction conducted by the Bank of Ghana. The post Treasury Bill interest rates range between 4.83% and 9.98% appeared first on Ghana Busi",
+      "publishedAt": "2026-12-28T11:53:01+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Sixteen FX brokers cleared to support Ghana’s interbank forex in 2027",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/sixteen-fx-brokers-cleared-to-support-ghanas-interbank-forex-in-2027/",
+      "summary": "The Bank of Ghana (BoG) has authorised 16 foreign exchange (FX) brokers to operate on Ghana's interbank foreign exchange market in 2027 to support foreign currency transactions among financial institutions. The post Sixteen FX brokers cleared to support Ghana’",
+      "publishedAt": "2026-12-28T11:49:09+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Humserve Africa calls for continental action against drug crisis",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/humserve-africa-calls-for-continental-action-against-drug-crisis/",
+      "summary": "Humanity Services Africa Foundation (Humserve Africa) has called on African governments and regional institutions to address the continent’s evolving illicit drug landscape. The post Humserve Africa calls for continental action against drug crisis appeared fir",
+      "publishedAt": "2026-12-28T11:45:31+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "24-Hour Economy agreements building $5b catalytic projects for businesses",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/24-hour-economy-agreements-building-5b-catalytic-projects-for-businesses/",
+      "summary": "The 24-Hour Economy Programme has signed joint development agreements worth about $5.5 billion for 33 catalytic projects aimed at creating an enabling environment for businesses to grow and compete globally. The post 24-Hour Economy agreements building $5b cat",
+      "publishedAt": "2026-12-28T11:41:22+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "What the November cyber attacks mean for Ghana’s fintech ecosystem",
+      "url": "https://www.ghanabusinessnews.com/2026/12/28/what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem/",
+      "summary": "The outage that froze bank apps, instant transfers and wallet top-ups from 27 November 2026 began as a banking story, but is now a fintech story, and its lessons will shape the sector for years. The post What the November cyber attacks mean for Ghana’s fintech",
+      "publishedAt": "2026-12-28T11:37:50+00:00",
+      "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "RUPAG commends Customs, Police for intercepting eight trucks carrying suspected export-bound raw rubber",
+      "url": "https://www.myjoyonline.com/rupag-commends-customs-police-for-intercepting-eight-trucks-carrying-suspected-export-bound-raw-rubber/",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has commended the Customs Division of the Ghana Revenue Authority (GRA) and the Ghana Police Service for intercepting eight trucks carrying raw rubber suspected to be destined for unauthorised export.",
+      "publishedAt": "2026-12-28T14:49:20+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Banks stronger as bad loans fall to 13.1% – BoG Investor Bulletin report",
+      "url": "https://www.myjoyonline.com/banks-stronger-as-bad-loans-fall-to-13-1-bog-investor-bulletin-report/",
+      "summary": "The banking sector remains solvent, profitable and liquid, this is according to the third edition of the Bank of Ghana (BoG) Investor Bulletin report published in December 2026. The report said total assets of banks rose 21.2% year-on-year to GH¢512.9 billion ",
+      "publishedAt": "2026-12-28T14:39:52+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "GSE up 56.5% in November 2026 as Ghana eyes 2027 tests",
+      "url": "https://www.myjoyonline.com/gse-up-56-5-in-2026-as-ghana-eyes-2027-tests/",
+      "summary": "The third edition of the Bank of Ghana (BoG) Investor Bulletin report has shown that the Ghana Stock Exchange (GSE) Composite Index closed November at 13,726.36 points, with a year-to-date gain of 56.51%, despite a 4.03% decline in November. According to the r",
+      "publishedAt": "2026-12-28T14:08:53+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Ejura-Sekyedumase supports 122 persons with disabilities with livelihood equipment and start-up capital",
+      "url": "https://www.myjoyonline.com/ejura-sekyedumase-supports-122-persons-with-disabilities-with-livelihood-equipment-and-start-up-capital/",
+      "summary": "Beneficiaries receive business equipment, start-up capital, educational and medical assistance as Social Welfare Department warns against selling items",
+      "publishedAt": "2026-12-28T11:03:58+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Regulatory clarity key to tokenisation growth in African capital markets – SIMS MD",
+      "url": "https://www.myjoyonline.com/regulatory-clarity-key-to-tokenisation-growth-in-african-capital-markets-sims-md/",
+      "summary": "Kwabena Boamah, the Managing Director of Stanbic Investment Management Services (SIMS), has called for greater regulatory clarity and collaboration to support the integration of virtual assets and tokenisation into African capital markets.",
+      "publishedAt": "2026-12-28T04:50:00+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.myjoyonline.com/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/",
+      "summary": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+      "publishedAt": "2026-12-28T03:04:00+00:00",
+      "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
@@ -473,54 +521,6 @@
       "url": "https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/",
       "summary": "MobileMoney Fintech Limited (MMFL) has honoured 107 outstanding mobile money agents and merchants in the Greater Accra Region, as the company pushes to expand digital financial services beyond traditional money transfers and cash withdrawals.",
       "publishedAt": "2026-12-26T21:44:00+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "‘People buy imported Banku Ta from China Mall’ – TUC raises concern over imports",
-      "url": "https://www.myjoyonline.com/people-buy-imported-banku-ta-from-china-mall-tuc-raises-concern-over-imports/",
-      "summary": "The Trades Union Congress (TUC) has raised alarm over Ghana’s growing appetite for imported goods, warning that the appreciation of the cedi and the proliferation of China Malls are hurting domestic traders and local producers.",
-      "publishedAt": "2026-12-26T09:27:39+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Economic recovery not improving lives of ordinary Ghanaians – TUC",
-      "url": "https://www.myjoyonline.com/economic-recovery-not-improving-lives-of-ordinary-ghanaians-tuc/",
-      "summary": "The Trades Union Congress (TUC) has expressed deep concern over Ghana’s economic recovery, warning that the impressive macroeconomic indicators are yet to translate into improved living conditions for workers and ordinary Ghanaians.",
-      "publishedAt": "2026-12-26T07:37:00+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "BoG clears 20 firms to operate on Ghana’s interbank forex market in 2027",
-      "url": "https://www.myjoyonline.com/bog-clears-20-firms-to-operate-on-ghanas-interbank-forex-market-in-2027/",
-      "summary": "The Bank of Ghana (BoG) has authorised 20 financial institutions to operate on Ghana’s interbank foreign exchange market in 2027, warning that firms that breach regulatory requirements risk losing their approval.",
-      "publishedAt": "2026-12-26T05:56:00+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "COPEC urges gov’t to modernise TOR, backs refinery’s long-term recovery",
-      "url": "https://www.myjoyonline.com/copec-urges-govt-to-modernise-tor-backs-refinerys-long-term-recovery/",
-      "summary": "The Chamber of Petroleum Consumers (COPEC) has called on the government to prioritise the modernisation of the Tema Oil Refinery (TOR) as the facility resumes refining operations.",
-      "publishedAt": "2026-12-25T20:17:17+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Government to build National AI Centre, upgrade rural networks to 4G – Ato Forson",
-      "url": "https://www.myjoyonline.com/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson-2/",
-      "summary": "The government has announced plans to establish a National Artificial Intelligence (AI) Centre and upgrade rural telecommunications networks from 2G to 4G as part of efforts to transform Ghana into a technology-driven economy. The Minister for Finance, Dr Cass",
-      "publishedAt": "2026-12-25T14:47:33+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "UN warns land degradation is accelerating, threatening food security and livelihoods worldwide",
-      "url": "https://www.myjoyonline.com/un-warns-land-degradation-is-accelerating-threatening-food-security-and-livelihoods-worldwide/",
-      "summary": "Land degradation is accelerating, with at least 100 million hectares lost to degradation every year, threatening food production, freshwater supplies and livelihoods worldwide, a new UN report warns. The report estimates that the crisis costs the global econom",
-      "publishedAt": "2026-12-25T12:35:25+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -661,7 +661,7 @@
       "category": "Public macro fallback"
     },
     {
-      "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
+      "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
       "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
       "summary": "",
       "publishedAt": null,
@@ -669,7 +669,7 @@
       "category": "Public macro fallback"
     },
     {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
       "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
       "summary": "",
       "publishedAt": null,
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,7 +730,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,7 +739,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-27T17:17:19.360707+00:00"
+      "fetchedAt": "2026-12-28T21:24:15.809810+00:00"
     }
   ]
 }
