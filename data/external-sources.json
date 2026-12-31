@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:04:57.705672+00:00",
-  "generatedAtGhana": "2026-12-30T23:04:57.705672+00:00",
+  "generatedAt": "2026-12-31T18:30:27.178938+00:00",
+  "generatedAtGhana": "2026-12-31T18:30:27.178938+00:00",
   "schedule": "Daily at 11:00 Africa/Accra via GitHub Actions",
   "disclaimer": "Public pages and RSS feeds are used for monitoring and source discovery. Use licensed feeds for trading-grade stock data.",
   "indicators": {
@@ -19,14 +19,14 @@
       "url": "https://www.bog.gov.gh/"
     },
     "fx": {
-      "usdGhsMid": 12.02,
+      "usdGhsMid": 11.85,
       "rateBasis": "public news reported rate",
       "source": "Bank of Ghana Daily Interbank FX Rates",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "sourceType": "public_news_fallback",
-      "asOf": "30 Dec 2026",
-      "usdGhsBuying": 12.014,
-      "usdGhsSelling": 12.026
+      "asOf": "31 Dec 2026",
+      "usdGhsBuying": 11.8441,
+      "usdGhsSelling": 11.8559
     },
     "ghanaStatisticalService": {
       "cpiInflationYoy": 5.4,
@@ -101,7 +101,7 @@
       "category": "Official macro"
     },
     {
-      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 12.0200 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
+      "title": "Day's Weighted Average Rate Day’s Weighted Median Rate: 11.8500 table.wpDataTable td.numdata { text-align: right !important; } /* buttons font color */ .wpDataTables .wdt-checkbox-filter.btn, .wpDataTables .selecter .selecter-selected, .wdt-frontend-modal .btn:not(.dropdown-toggle), div.dt-button-collection a.dt-button.active:not(.disabled), div.dt-button-collection button.dt-button.active:not(.disabled) { color: #222222 !important; } /** buttons background hover color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { background-color: #ebbd3f !important; background-image: none !important; } /** buttons hover border color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { border-color: #222222 !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover, div.dt-button-collection button.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } /** buttons hover font color */ .wpDataTables .wdt-checkbox-filter.btn:hover, .wdt-frontend-modal .btn:not(.dropdown-toggle).btn:hover, div.dt-button-collection a.dt-button.active:not(.disabled):hover { color: rgb(0,0,0) !important; } .wpdt-c .wpDataTablesWrapper table.wpDataTable thead tr:nth-child(2) th { overflow: visible; }",
       "url": "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/",
       "summary": "",
       "publishedAt": null,
@@ -269,7 +269,7 @@
       "category": "Investment research"
     },
     {
-      "title": "North America Credit Outlook Balances AI-Led Growth and Higher Rates",
+      "title": "Global Credit Outlook 2027",
       "url": "https://www.fitchratings.com/",
       "summary": "",
       "publishedAt": null,
@@ -397,67 +397,107 @@
       "category": "Sovereign credit research"
     },
     {
-      "title": "President announces increase in National Service allowance",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/president-announces-increase-in-national-service-allowance/",
-      "summary": "President John Dramani Mahama has announced an increase in the National Service Scheme (NSS) personnel allowance from GH₵700 to GH₵1,200. The post President announces increase in National Service allowance appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-30T11:59:35+00:00",
+      "title": "Power play at the Institute of Local Government Studies",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/power-play-at-the-institute-of-local-government-studies/",
+      "summary": "An investigative examination of how two senior officers were interdicted without a demonstrable Governing Council resolution, why a ministerial intervention failed to resolve the controversy, and how unanswered questions about institutional authority continue ",
+      "publishedAt": "2026-12-31T12:09:08+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "F-Line Housing Project: SSNIT’s conflicting figures raise fresh questions about a GH¢61.7m investment",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/f-line-housing-project-ssnits-conflicting-figures-raise-fresh-questions-about-a-gh%c2%a261-7m-investment/",
-      "summary": "The Social Security and National Insurance Trust (SSNIT) has offered fresh information about its troubled F-Line Housing Project, but rather than resolving concerns about the investment, its latest disclosure has raised an even bigger question: How can a proje",
-      "publishedAt": "2026-12-30T11:55:02+00:00",
+      "title": "Ghana ends 2026 with stronger economic fundamentals",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/ghana-ends-2026-with-stronger-economic-fundamentals/",
+      "summary": "Ghana is ending 2026 with stronger economic fundamentals, supported by improved growth, declining inflation and better financial market performance, making the country more attractive to domestic and foreign investors. The post Ghana ends 2026 with stronger ec",
+      "publishedAt": "2026-12-31T11:48:48+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "The SSNIT real estate gamble: Billions of pension funds in bricks, empty towers and unanswered questions",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/the-ssnit-real-estate-gamble-billions-of-pension-funds-in-bricks-empty-towers-and-unanswered-questions/",
-      "summary": "This is the concluding part of investigations into SSNIT's property investments, and it reveals worrying vacancies, delayed projects, mounting maintenance concerns and unanswered financial questions. The post The SSNIT real estate gamble: Billions of pension f",
-      "publishedAt": "2026-12-30T11:46:51+00:00",
+      "title": "Tebon Zumah takes over as Acting GPHA Director-General",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/tebon-zumah-takes-over-as-acting-gpha-director-general/",
+      "summary": "Mr Tebon Zumah, Esq., has officially assumed office as Acting Director-General of the Ghana Ports and Harbours Authority (GPHA), following a handing-over ceremony at the GPHA Towers. The post Tebon Zumah takes over as Acting GPHA Director-General appeared firs",
+      "publishedAt": "2026-12-31T11:44:03+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Intergenerational dialogue explores Plaatje’s evidentiary approach",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/intergenerational-dialogue-explores-plaatjes-evidentiary-approach/",
-      "summary": "Hot on the heels of the collapsed COP 31 in Türkiye, is an intergenerational dialogue in Southern Africa. The event is in the spirit of Black Wednesday and is held as a tribute to Sol Plaatje, one of the region’s most illustrious writers. The post Intergenerat",
-      "publishedAt": "2026-12-30T11:31:54+00:00",
+      "title": "World Internet Conference proposes initiatives for inclusive AI ecosystem",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/world-internet-conference-proposes-initiatives-for-inclusive-ai-ecosystem/",
+      "summary": "The 2026 World Internet Conference Wuzhen Summit has asked stakeholders to build synergies for a fair, trustworthy and sustainable Artificial Intelligence (AI) ecosystem. The post World Internet Conference proposes initiatives for inclusive AI ecosystem appear",
+      "publishedAt": "2026-12-31T11:37:54+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Permagardens give hope to hungry children in Kenyan village",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/permagardens-give-hope-to-hungry-children-in-kenyan-village/",
-      "summary": "Afternoons in Zinzi village, in Kenya’s Kinango Sub-County, once fell quiet. Beneath mango trees and in the shaded corners of compounds, children under eight lay still. They were not resting after a day of play. They were hungry. The post Permagardens give hop",
-      "publishedAt": "2026-12-30T11:16:17+00:00",
+      "title": "President refers petition for creation of Kusaug Region to Council of State",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/president-refers-petition-for-creation-of-kusaug-region-to-council-of-state/",
+      "summary": "In accordance with Article 5(2)(a) of the 1992 Constitution, President John Dramani Mahama referred to the Council of State, for its consideration and advice, a petition for the creation of the new Kusaug Region out of the current Upper East Region. The post P",
+      "publishedAt": "2026-12-31T11:18:56+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "I want my money in my hand",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/i-want-my-money-in-my-hand/",
-      "summary": "Ghana’s banking cyberattacks leave traders torn between official assurances and the comfort of cash The post I want my money in my hand appeared first on Ghana Business News .",
-      "publishedAt": "2026-12-30T09:11:49+00:00",
+      "title": "Government directs schools to reopen on January 5",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/government-directs-schools-to-reopen-on-january-5/",
+      "summary": "The government has directed assisted secondary schools to reopen on January 5, 2027, despite financial challenges. The post Government directs schools to reopen on January 5 appeared first on Ghana Business News .",
+      "publishedAt": "2026-12-31T11:00:15+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Peace Council seeks AI tool to curb hate speech",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/peace-council-seeks-ai-tool-to-curb-hate-speech/",
-      "summary": "The National Peace Council (NPC) is engaging a United States university to develop an artificial intelligence (AI) system to monitor hate speech ahead of the 2028 elections. The post Peace Council seeks AI tool to curb hate speech appeared first on Ghana Busin",
-      "publishedAt": "2026-12-30T09:05:48+00:00",
+      "title": "The garden must feed its own children: Mahama’s moment to make Africa respected",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/the-garden-must-feed-its-own-children-mahamas-moment-to-make-africa-respected/",
+      "summary": "The African sages say: “A village without the elderly is like a well without water.” In Accra in the past week, President John Mahama went to the well. He did not go to be praised. He did not go to be photographed. He went to drink before he carries the bucket",
+      "publishedAt": "2026-12-31T10:55:59+00:00",
       "source": "Ghana Business News",
       "category": "Business news"
     },
     {
-      "title": "Ghana Health Service uncovers over 700 NCD cases",
-      "url": "https://www.ghanabusinessnews.com/2026/12/30/ghana-health-service-uncovers-over-700-ncd-cases/",
-      "summary": "The Ghana Health Service (GHS) has detected more than 700 previously undiagnosed cases of non-communicable diseases (NCDs) through community screening under the Free Primary Healthcare (FPH) initiative. The post Ghana Health Service uncovers over 700 NCD cases",
-      "publishedAt": "2026-12-30T08:51:44+00:00",
+      "title": "Antwi-Danso expresses concern over wider conflict following US strikes on Cuba",
+      "url": "https://www.ghanabusinessnews.com/2026/12/31/antwi-danso-expresses-concern-over-wider-conflict-following-us-strikes-on-cuba/",
+      "summary": "Dr Vladimir Antwi-Danso, a security and international relations expert, has expressed concern over the US military strikes on Cuba, saying it could trigger a wider international conflict. The post Antwi-Danso expresses concern over wider conflict following US ",
+      "publishedAt": "2026-12-31T10:42:18+00:00",
       "source": "Ghana Business News",
+      "category": "Business news"
+    },
+    {
+      "title": "Reconsider 1,450MW thermal plant, invest in solar instead – Bawumia",
+      "url": "https://www.myjoyonline.com/reconsider-1450mw-thermal-plant-invest-in-solar-instead-bawumia/",
+      "summary": "New Patriotic Party (NPP) flagbearer and leader Dr Mahamudu Bawumia has urged the government to reconsider plans to construct a 1,450MW natural gas thermal power plant in 2027, proposing instead an investment in 2,000MW of solar power. In a Facebook post on Th",
+      "publishedAt": "2026-12-31T11:52:24+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Telecel Cash expands digital lifestyle offering with eGotickets on Telecel Play App",
+      "url": "https://www.myjoyonline.com/telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel-play-app/",
+      "summary": "Telecel Cash is making event ticketing more accessible and convenient with the introduction of eGotickets on the Telecel Play App, a new feature that allows customers to discover events, purchase tickets and access them directly from their mobile phones.",
+      "publishedAt": "2026-12-31T11:07:48+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Tebon Zumah takes over as acting Director-General of GPHA",
+      "url": "https://www.myjoyonline.com/tebon-zumah-takes-over-as-acting-director-general-of-gpha/",
+      "summary": "Tebon Zumah, Esq., has formally taken over as acting Director-General of the Ghana Ports and Harbours Authority (GPHA), succeeding Major General Paul Seidu Tanye-Kulono following a handing-over ceremony at the GPHA Towers. The ceremony was witnessed by the Chi",
+      "publishedAt": "2026-12-31T10:21:19+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "Kantanka Group targets Ghana’s telecommunications market with SafoTel",
+      "url": "https://www.myjoyonline.com/kantanka-group-targets-ghanas-telecommunications-market-with-safotel/",
+      "summary": "The Kantanka Group is seeking to enter Ghana's telecommunications market by introducing SafoTel, an internet-powered calling platform which allows users to communicate with other SafoTel subscribers as well as make voice and video calls and connect with ordina",
+      "publishedAt": "2026-12-31T10:19:44+00:00",
+      "source": "MyJoyOnline Business",
+      "category": "Business news"
+    },
+    {
+      "title": "MTN Ghana honours mobile money agents and merchants in Northern Ghana as transactions hit one billion in a month",
+      "url": "https://www.myjoyonline.com/mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-transactions-hit-one-billion-in-a-month/",
+      "summary": "Mobile money agents and merchants in northern Ghana have been recognised for their role in expanding financial inclusion, as the country recorded more than one billion mobile money transactions in a single month for the first time. The milestone, reached in Au",
+      "publishedAt": "2026-12-31T01:27:04+00:00",
+      "source": "MyJoyOnline Business",
       "category": "Business news"
     },
     {
@@ -481,46 +521,6 @@
       "url": "https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/",
       "summary": "MTN Ghana has commenced 5G network technology trials across the country, becoming the first of the companies approved by the National Communications Authority (NCA) to begin testing, as part of preparations for the eventual commercial rollout of 5G services in",
       "publishedAt": "2026-12-30T18:56:45+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Bawa Rock donates GH¢750,000 to settle bills of needy KATH patients",
-      "url": "https://www.myjoyonline.com/bawa-rock-donates-gh%c2%a2750000-to-settle-bills-of-needy-kath-patients/",
-      "summary": "Bawa Rock Company Limited has donated GH¢750,000 to the Komfo Anokye Teaching Hospital (KATH) to help settle the medical bills of financially disadvantaged patients receiving care at its Emergency Medicine Department. The donation, made as part of the company'",
-      "publishedAt": "2026-12-30T18:14:34+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Ghana building cost inflation holds at 5.5% in November – GSS",
-      "url": "https://www.myjoyonline.com/ghana-building-cost-inflation-holds-at-5-5-in-november-gss/",
-      "summary": "Ghana’s building cost inflation remained unchanged at 5.5% in November 2026, as rising prices of construction materials and equipment continued to put pressure on building projects. The latest Prime Building Cost Index (PBCI) released by the Ghana Statistical ",
-      "publishedAt": "2026-12-30T18:07:22+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "Fidelity Bank Ghana concludes record IPO year in Africa",
-      "url": "https://www.myjoyonline.com/fidelity-bank-ghana-concludes-record-ipo-year-in-africa/",
-      "summary": "To wrap up a year of record Initial Public Offerings (IPOs) in Africa that surpassed those in the US, Europe, Asia and Latin America, Fidelity Bank Ghana went public on the Ghana Stock Exchange (GSE) on 21st December 2026 after raising $138M at a $660M market ",
-      "publishedAt": "2026-12-30T15:02:00+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "New GPHA acting Director-General, Tebon Zumah, pledges operational reforms as he assumes office",
-      "url": "https://www.myjoyonline.com/new-gpha-acting-director-general-tebon-zumah-pledges-operational-reforms-as-he-assumes-office/",
-      "summary": "The Acting Director-General of the Ghana Ports and Harbours Authority, Tebon Zumah, has pledged to work closely with the government, management, staff and industry stakeholders to address longstanding operational challenges, improve efficiency and promote the ",
-      "publishedAt": "2026-12-30T14:27:29+00:00",
-      "source": "MyJoyOnline Business",
-      "category": "Business news"
-    },
-    {
-      "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
-      "url": "https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/",
-      "summary": "The President of the Chamber of Automobile Dealership Ghana (CADEG), Obrempong Nana Adu Bonsu Agyekum Prempeh, has urged Ghana to expand urban mass transit systems and develop safer walking and cycling routes",
-      "publishedAt": "2026-12-30T10:02:31+00:00",
       "source": "MyJoyOnline Business",
       "category": "Business news"
     },
@@ -661,7 +661,7 @@
       "category": "Public macro fallback"
     },
     {
-      "title": "GWL explains why customers may receive water bills despite supply interruptions",
+      "title": "Free SHS: Zero mentions in 2027 budget, and still no full-year bill for 2025 and 2026",
       "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
       "summary": "",
       "publishedAt": null,
@@ -669,7 +669,7 @@
       "category": "Public macro fallback"
     },
     {
-      "title": "Dual Citizenship Bill: Allow diaspora Ghanaians to become MPs, ministers – Dennis Ampofo",
+      "title": "Statistics Bill must be passed in 2027 — Government Statistician",
       "url": "https://www.myjoyonline.com/?s=91-day+treasury+bill+rate",
       "summary": "",
       "publishedAt": null,
@@ -685,7 +685,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "GSE Listed Companies",
@@ -694,7 +694,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "GSE Disclosure Portal",
@@ -703,7 +703,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Bank of Ghana",
@@ -712,7 +712,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Bank of Ghana FX Rates",
@@ -721,7 +721,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Ghana Statistical Service",
@@ -730,7 +730,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "SAS Finance Group Research",
@@ -739,7 +739,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "SIC Brokerage Daily Equity Market Report",
@@ -748,7 +748,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Fitch Ratings",
@@ -757,7 +757,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Fitch Sovereigns",
@@ -766,7 +766,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Business & Financial Times",
@@ -775,7 +775,7 @@
       "kind": "rss",
       "ok": false,
       "error": "HTTP Error 404: Not Found",
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Ghana Business News",
@@ -784,7 +784,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Citi Business News",
@@ -793,7 +793,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "MyJoyOnline Business",
@@ -802,7 +802,7 @@
       "kind": "rss",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "MyJoyOnline USD GHS Search",
@@ -811,7 +811,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "CurrencyRate USD GHS",
@@ -820,7 +820,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "MyJoyOnline GSE Search",
@@ -829,7 +829,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "MyJoyOnline Policy Rate Search",
@@ -838,7 +838,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "MyJoyOnline Treasury Bill Search",
@@ -847,7 +847,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "MyJoyOnline Inflation Search",
@@ -856,7 +856,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "MyJoyOnline GDP Search",
@@ -865,7 +865,7 @@
       "kind": "html",
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     },
     {
       "name": "Bloomberg Markets",
@@ -874,7 +874,7 @@
       "kind": "html",
       "ok": false,
       "error": "HTTP Error 403: Forbidden",
-      "fetchedAt": "2026-12-30T23:04:57.705672+00:00"
+      "fetchedAt": "2026-12-31T18:30:27.178938+00:00"
     }
   ]
 }
